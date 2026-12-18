@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import pictureAlgorithm from "@/assets/certily/make-picture-algorithm.png";
 import kidsTablets from "@/assets/certily/step-1-choose.png";
 import kidsFloor from "@/assets/certily/hero-kids-floor.png";
+import dataStory from "@/assets/certily/make-data-story.png";
 import certificatePhoto from "@/assets/certily/step-3-certificate.png";
 import familyLaptop from "@/assets/certily/hero-main.png";
 import certifierLogo from "@/assets/certily/certifier-logo.png";
@@ -54,6 +55,35 @@ const OUTCOME: Record<
     image: dropIn("pre-outcome") ?? familyLaptop,
   },
 };
+
+const MIDDLE_SCHOOL_ORDER = {
+  title: "M1 → choose M2/M3 → choose M4/M5",
+  intro: "Buy one or several; the full pathway is optional.",
+  steps: [
+    { step: "Step 1", title: "M1", body: "Start with Python Foundations and Computational Thinking", image: kidsTablets, bg: "#FFFFFF" },
+    { step: "Step 2", title: "M2 or M3", body: "Choose Data Literacy and Visualisation · How AI Works", image: dataStory, bg: PEACH },
+    { step: "Step 3", title: "M4 or M5", body: "Choose Prototyping · Cyber Safety and Responsible Technology", image: kidsFloor, bg: "#FFFFFF" },
+    { step: "Step 4", title: "Showcase", body: "Category completion and badge (full pathway)", image: certificatePhoto, bg: "linear-gradient(135deg,#DDF7F3,#E8F8F5)", badge: true },
+  ],
+};
+ORDER.middle = MIDDLE_SCHOOL_ORDER;
+ORDER.middleschool = MIDDLE_SCHOOL_ORDER;
+
+const MIDDLE_SCHOOL_OUTCOME = {
+  kicker: "Portfolio outcome",
+  title: "What your learner finishes with",
+  intro: "Python scripts, data stories, AI experiments, working prototypes and a responsible-technology campaign.",
+  items: [
+    { code: "M1", text: "Readable Python, data structures, tests and algorithm explanation" },
+    { code: "M2", text: "Clean dataset, chart, data dictionary and limitations" },
+    { code: "M3", text: "Low-code model experiment, error analysis and concept map" },
+    { code: "M4", text: "Prototype, system diagram, feedback and test report" },
+    { code: "M5", text: "Threat model, safety checklist and response exercise" },
+  ],
+  image: familyLaptop,
+};
+OUTCOME.middle = MIDDLE_SCHOOL_OUTCOME;
+OUTCOME.middleschool = MIDDLE_SCHOOL_OUTCOME;
 
 export function AgeOrderSection({ slug }: { slug: string }) {
   const d = ORDER[slug];

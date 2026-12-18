@@ -29,12 +29,26 @@ const IMAGES: Record<string, { main: string; topRight: string; bottomLeft: strin
     bottomLeft: dropIn("el-hero-data") ?? dataStory,
   },
 };
+const MIDDLE_SCHOOL_IMAGES = {
+  main: teensRobot,
+  topRight: dataStory,
+  bottomLeft: kidsTablets,
+};
+IMAGES.middle = MIDDLE_SCHOOL_IMAGES;
+IMAGES.middleschool = MIDDLE_SCHOOL_IMAGES;
 
 // Icon and colours of the floating certification card for each age page.
 const STYLES: Record<string, { icon: ReactNode; iconColor: string; glow: string }> = {
   "pre-elementary": { icon: <Sparkles className="h-5 w-5" />, iconColor: "#C2410C", glow: "rgba(255,122,89,0.15)" },
   elementary: { icon: <Code className="h-5 w-5" />, iconColor: "#B45309", glow: "rgba(253,185,47,0.22)" },
 };
+const MIDDLE_SCHOOL_STYLE = {
+  icon: <Code className="h-5 w-5" />,
+  iconColor: "#0F766E",
+  glow: "rgba(20,184,166,0.18)",
+};
+STYLES.middle = MIDDLE_SCHOOL_STYLE;
+STYLES.middleschool = MIDDLE_SCHOOL_STYLE;
 
 function FloatCard({
   icon,

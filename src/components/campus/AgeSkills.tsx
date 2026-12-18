@@ -100,3 +100,13 @@ PHOTOS["elementary"] = [
   elDrop("el-e4-machines") ?? familyLaptop,
   elDrop("el-e5-genai") ?? liveClass,
 ];
+
+const middleSchoolPhotos = [
+  kidsTablets,
+  dataStory,
+  teensRobot,
+  familyLaptop,
+  liveClass,
+];
+PHOTOS.middle = middleSchoolPhotos;
+PHOTOS.middleschool = middleSchoolPhotos;

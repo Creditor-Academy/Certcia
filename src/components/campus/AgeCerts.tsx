@@ -13,8 +13,10 @@ const pathwayFiles = import.meta.glob("@/assets/certily/pre-pathway.{png,webp,jp
 }) as Record<string, string>;
 const PATHWAY_PHOTOS: Record<string, string> = {
   "pre-elementary": Object.values(pathwayFiles)[0] ?? fallbackPathway,
-    elementary: liveClass,
+  elementary: liveClass,
 };
+PATHWAY_PHOTOS.middle = fallbackPathway;
+PATHWAY_PHOTOS.middleschool = fallbackPathway;
 
 function Label({ children }: { children: ReactNode }) {
   return (
