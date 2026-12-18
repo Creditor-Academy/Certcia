@@ -144,6 +144,7 @@ const MIDDLE_SCHOOL_PAGE: AgePage = {
 };
 
 AGE_PAGES.middle = MIDDLE_SCHOOL_PAGE;
+// Keep the requested /ai-courses/middleschool URL and the existing middle slug in sync.
 AGE_PAGES.middleschool = MIDDLE_SCHOOL_PAGE;
 
 
@@ -324,6 +325,109 @@ export const AGE_CERTS: Record<string, AgeCerts> = {
     },
   },
 };
+
+const MIDDLE_SCHOOL_CERTS: AgeCerts = {
+  eyebrow: "Middle School",
+  stage: "middle",
+  title: "All five Middle School certifications, in full",
+  intro:
+    "Purpose, modules, skills, assessment evidence and prerequisites for each one. Every certification can be bought on its own and ends with its own certificate, issued via Certifier.",
+  hours: "20 h · 6 weeks",
+  time: "20 h: 14 live · 4 self-paced · 2 project",
+  toPass: "Rubric ≥ 70% + responsible-use check",
+  accent: "#14B8A6",
+  ink: "#0F766E",
+  tint: "#DDF7F3",
+  line: "#B8EAE3",
+  badgeText: "#FFFFFF",
+  pathwayBg: "#E8F8F5",
+  items: [
+    {
+      code: "M1",
+      title: "Python Foundations and Computational Thinking",
+      purpose: "Transition to text programming and systematic problem solving.",
+      modules: [
+        "Variables and syntax",
+        "Conditions, loops and functions",
+        "Lists, files and debugging",
+        "Mini-project and code review",
+      ],
+      skills: ["Programming", "Algorithms", "Debugging", "Problem solving"],
+      evidence: "Readable Python, data structures, tests, algorithm explanation.",
+      forWho: "Grades 6–8",
+      prerequisites: "Basic typing and maths",
+    },
+    {
+      code: "M2",
+      title: "Data Literacy and Visualisation",
+      purpose: "Teach the data pipeline that supports AI.",
+      modules: [
+        "Data types and collection",
+        "Cleaning and missing values",
+        "Charts and basic statistics",
+        "Data story and peer critique",
+      ],
+      skills: ["Data analysis", "Visualisation", "Bias", "Communication"],
+      evidence: "Clean dataset, chart, data dictionary, limitations.",
+      forWho: "Grades 6–8",
+      prerequisites: "M1 or equivalent",
+    },
+    {
+      code: "M3",
+      title: "How AI Works: Perception, Learning and Language",
+      purpose: "Introduce AI through accessible experiments.",
+      modules: [
+        "Perception and representation",
+        "Training data, labels and classification",
+        "Language, recommendations and GenAI",
+        "Model test and error analysis",
+      ],
+      skills: ["AI4K12 perception", "Learning", "Natural interaction", "Impact"],
+      evidence: "Low-code model experiment, error analysis, concept map.",
+      forWho: "Grades 6–8",
+      prerequisites: "M1 recommended",
+    },
+    {
+      code: "M4",
+      title: "Web, App and Physical-Computing Prototyping",
+      purpose: "Combine code, interface, sensors or APIs.",
+      modules: [
+        "User needs and data flow",
+        "Web/app or microcontroller basics",
+        "APIs, sensors and events",
+        "Prototype test and demo",
+      ],
+      skills: ["Digital solutions", "Systems", "Design", "Coding"],
+      evidence: "Prototype, system diagram, feedback, test report.",
+      forWho: "Grades 6–8",
+      prerequisites: "M1",
+    },
+    {
+      code: "M5",
+      title: "Cyber Safety and Responsible Technology",
+      purpose: "Build security habits and ethical reasoning.",
+      modules: [
+        "Accounts, privacy and phishing",
+        "Networks and common threats",
+        "Secure and inclusive design",
+        "Incident-response scenario and campaign",
+      ],
+      skills: ["Systems", "Security", "Privacy", "Ethics"],
+      evidence: "Threat model, safety checklist, response exercise.",
+      forWho: "Grades 6–8",
+      prerequisites: "None; M1 recommended",
+    },
+  ],
+  pathway: {
+    eyebrow: "Full pathway",
+    title: "All five Middle School certifications",
+    body: "100 hours, five certificates (each issued via Certifier) and a category completion badge.",
+    button: "See the pathway",
+  },
+};
+
+AGE_CERTS.middle = MIDDLE_SCHOOL_CERTS;
+AGE_CERTS.middleschool = MIDDLE_SCHOOL_CERTS;
 
 
 export type AgeExtras = {
