@@ -173,6 +173,24 @@ export const AGE_SKILLS: Record<string, AgeSkills> = {
   },
 };
 
+const MIDDLE_SCHOOL_SKILLS: AgeSkills = {
+  title: "Five skills for Grades 6–8",
+  intro: "One skill per certification. Each tile links to the full certification below.",
+  accent: "#14B8A6",
+  badgeText: "#FFFFFF",
+  ink: "#0F766E",
+  items: [
+    { code: "M1", title: "Python programming", body: "Transition to text programming and systematic problem solving." },
+    { code: "M2", title: "Data literacy", body: "Teach the data pipeline that supports AI." },
+    { code: "M3", title: "How AI works", body: "Introduce AI through accessible experiments." },
+    { code: "M4", title: "Prototyping", body: "Combine code, interface, sensors or APIs." },
+    { code: "M5", title: "Cyber safety", body: "Build security habits and ethical reasoning." },
+  ],
+};
+
+AGE_SKILLS.middle = MIDDLE_SCHOOL_SKILLS;
+AGE_SKILLS.middleschool = MIDDLE_SCHOOL_SKILLS;
+
 
 export type AgeCert = {
   code: string;
