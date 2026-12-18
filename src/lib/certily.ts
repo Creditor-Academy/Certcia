@@ -130,6 +130,22 @@ export const AGE_PAGES: Record<string, AgePage> = {
   },
 };
 
+const MIDDLE_SCHOOL_PAGE: AgePage = {
+  label: "Middle School",
+  range: "Grades 6–8",
+  title: "Python, data and AI courses for Middle School (Grades 6–8)",
+  body:
+    "Middle School is where learners make the jump from blocks to real text code. Starting with Python Foundations, students learn the data pipeline behind AI, run their own model experiments, prototype web and physical-computing projects and build lasting cyber-safety habits. Each certification ends with evidence they can keep: readable code, a clean dataset, a test report or a threat model.",
+  chips: ["Grades 6–8", "5 certifications", "20 hours each", "6 weeks each", "100-hour pathway"],
+  certCard: { title: "5 skill certifications", sub: "M1 to M5 · 20 hours each" },
+  seoTitle: "Python, AI & Data Courses for Grades 6–8",
+  seoDescription:
+    "Live Python, data, AI and cyber-safety certifications for Grades 6–8. Six-week, 20-hour courses where students build real projects.",
+};
+
+AGE_PAGES.middle = MIDDLE_SCHOOL_PAGE;
+AGE_PAGES.middleschool = MIDDLE_SCHOOL_PAGE;
+
 
 export type AgeSkills = {
   title: string;
