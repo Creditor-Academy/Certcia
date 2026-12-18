@@ -28,9 +28,9 @@ export function AgeGroupsSection() {
           {AGE_CARDS.map((card) => (
             <Link
               key={card.id}
-              to="/learning"
-              search={{ stage: card.id }}
-              hash="courses-section"
+              to={card.id === "middle" ? "/ai-courses/middleschool" : "/learning"}
+              search={card.id === "middle" ? undefined : { stage: card.id }}
+              hash={card.id === "middle" ? undefined : "courses-section"}
               className="group flex flex-col overflow-hidden rounded-2xl border border-[#E4E2F0] bg-white shadow-[0_10px_30px_-18px_rgba(15,21,51,0.25)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_44px_-18px_rgba(15,21,51,0.32)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5B4CF5]"
             >
               <div className="relative aspect-[16/9] overflow-hidden">

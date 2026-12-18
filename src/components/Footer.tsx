@@ -4,12 +4,12 @@ import certifierLogo from "@/assets/certily/certifier-logo.png";
 
 // Age-group links open the learning page on that stage (same as the home page cards).
 const AGE_LINKS = [
-  { text: "Pre-elementary", stage: "pre-elementary", dot: "#FF6B4A" },
-  { text: "Elementary", stage: "elementary", dot: "#FDB92F" },
-  { text: "Middle School", stage: "middle", dot: "#14B8A6" },
-  { text: "High School", stage: "high", dot: "#2F6BFF" },
-  { text: "College & Universities", stage: "college", dot: "#8B5CF6" },
-  { text: "Professionals", stage: "professional", dot: "#34D399" },
+  { text: "Pre-elementary", stage: "pre-elementary", dot: "#FF6B4A", to: undefined },
+  { text: "Elementary", stage: "elementary", dot: "#FDB92F", to: undefined },
+  { text: "Middle School", stage: "middle", dot: "#14B8A6", to: "/ai-courses/middleschool" },
+  { text: "High School", stage: "high", dot: "#2F6BFF", to: undefined },
+  { text: "College & Universities", stage: "college", dot: "#8B5CF6", to: undefined },
+  { text: "Professionals", stage: "professional", dot: "#34D399", to: undefined },
 ];
 
 // Temporary targets map to existing pages. Change "to" when the new routes exist.
@@ -91,9 +91,9 @@ export function Footer() {
               {AGE_LINKS.map((a) => (
                 <li key={a.text}>
                   <Link
-                    to="/learning"
-                    search={{ stage: a.stage }}
-                    hash="courses-section"
+                    to={a.to ?? "/learning"}
+                    search={a.to ? undefined : { stage: a.stage }}
+                    hash={a.to ? undefined : "courses-section"}
                     className={`${LINK_CLASS} inline-flex items-center gap-2.5`}
                   >
                     <span
