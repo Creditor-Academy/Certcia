@@ -479,6 +479,43 @@ export const AGE_EXTRAS: Record<string, AgeExtras> = {
   },
 };
 
+const MIDDLE_SCHOOL_EXTRAS: AgeExtras = {
+  hoursTitle: "About 3¼ hours a week, plus your Personalised Tutor",
+  faqTitle: "Middle School questions",
+  faqs: [
+    {
+      q: "Can we take just one Middle School certification?",
+      a: "Yes. Each one can be completed on its own, with its own outcome, artefact and certificate issued via Certifier.",
+    },
+    {
+      q: "Which certification should we start with?",
+      a: "The recommended order is M1 → M2/M3 → M4/M5. Prerequisites are listed on every certification card above.",
+    },
+    {
+      q: "How much time does it take each week?",
+      a: "Three 45-minute live classes a week for six weeks, plus about 40 minutes of self-paced work and a 30-minute milestone clinic in Week 3.",
+    },
+    {
+      q: "How is it assessed?",
+      a: "A common rubric: understanding 25%, application 30%, responsible practice 20%, communication 15%, reflection 10%. The pass mark is 70% plus a responsible-use check.",
+    },
+    {
+      q: "Is there a Personalised Tutor?",
+      a: "Yes: personalised guidance and support that adapts to each learner’s pace. Format and access details:",
+      tbc: true,
+    },
+  ],
+  next: {
+    title: "Ready for High School next?",
+    body: "When a learner outgrows Middle School, the High School certifications are the next step up.",
+    primary: { label: "Explore High School", to: "/learning", search: { stage: "high" }, hash: "courses-section" },
+    secondary: { label: "Talk to an advisor", to: "/contact" },
+  },
+};
+
+AGE_EXTRAS.middle = MIDDLE_SCHOOL_EXTRAS;
+AGE_EXTRAS.middleschool = MIDDLE_SCHOOL_EXTRAS;
+
 
 // Elementary age page (/ai-courses/elementary)
 AGE_PAGES["elementary"] = {
