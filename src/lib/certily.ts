@@ -268,6 +268,46 @@ const HIGH_SCHOOL_SKILLS: AgeSkills = {
 AGE_SKILLS.high = HIGH_SCHOOL_SKILLS;
 AGE_SKILLS.highschool = HIGH_SCHOOL_SKILLS;
 
+// College & Universities skills are kept separate so the dynamic age route can
+// reuse the same skill-section component without duplicating rendering logic.
+const COLLEGE_UNIVERSITY_SKILLS: AgeSkills = {
+  title: "Five skills for postsecondary learners",
+  intro: "One skill per certification. Each tile links to the full certification below.",
+  accent: "#8B5CF6",
+  badgeText: "#FFFFFF",
+  ink: "#6D28D9",
+  items: [
+    {
+      code: "U1",
+      title: "AI & machine learning foundations",
+      body: "Build reproducible classical ML pipelines with rigorous evaluation.",
+    },
+    {
+      code: "U2",
+      title: "Data engineering",
+      body: "Design resilient pipelines, quality checks and analytical dashboards.",
+    },
+    {
+      code: "U3",
+      title: "Deep learning",
+      body: "Explore vision, language, neural architectures and limitations.",
+    },
+    {
+      code: "U4",
+      title: "Responsible AI",
+      body: "Evaluate fairness, privacy, accountability, policy and impact.",
+    },
+    {
+      code: "U5",
+      title: "MLOps & capstone",
+      body: "Deploy, monitor and defend a reproducible AI research portfolio.",
+    },
+  ],
+};
+
+AGE_SKILLS.college = COLLEGE_UNIVERSITY_SKILLS;
+AGE_SKILLS.collegeuniversity = COLLEGE_UNIVERSITY_SKILLS;
+
 
 export type AgeCert = {
   code: string;
