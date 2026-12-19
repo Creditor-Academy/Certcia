@@ -90,11 +90,18 @@ function AgeCardLink({
   const className =
     "group flex flex-col overflow-hidden rounded-2xl border border-[#E4E2F0] bg-white shadow-[0_10px_30px_-18px_rgba(15,21,51,0.25)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_44px_-18px_rgba(15,21,51,0.32)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5B4CF5]";
 
-  if (card.id === "pre-elementary" || card.id === "elementary" || card.id === "middle") {
+  if (
+    card.id === "pre-elementary" ||
+    card.id === "elementary" ||
+    card.id === "middle" ||
+    card.id === "high"
+  ) {
     return (
       <Link
         to="/ai-courses/$age"
-        params={{ age: card.id === "middle" ? "middleschool" : card.id }}
+        params={{
+          age: card.id === "middle" ? "middleschool" : card.id === "high" ? "highschool" : card.id,
+        }}
         className={className}
       >
         {children}

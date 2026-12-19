@@ -9,7 +9,7 @@ const AGE_GROUPS: { label: string; dot: string; to: any }[] = [
   { label: "Pre-elementary", dot: "bg-[#FF6B4A]", to: "/ai-courses/pre-elementary" },
   { label: "Elementary", dot: "bg-[#FDB92F]", to: "/ai-courses/elementary" },
   { label: "Middle School", dot: "bg-[#14B8A6]", to: "/ai-courses/middleschool" },
-  { label: "High School", dot: "bg-[#2F6BFF]", to: "/learning" },
+  { label: "High School", dot: "bg-[#2F6BFF]", to: "/ai-courses/highschool" },
   { label: "College & Universities", dot: "bg-[#8B5CF6]", to: "/learning" },
   { label: "Professional", dot: "bg-[#0F5C4A]", to: "/learning" },
 ];
