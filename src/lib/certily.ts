@@ -683,6 +683,49 @@ const MIDDLE_SCHOOL_EXTRAS: AgeExtras = {
 AGE_EXTRAS.middle = MIDDLE_SCHOOL_EXTRAS;
 AGE_EXTRAS.middleschool = MIDDLE_SCHOOL_EXTRAS;
 
+// Supporting information for the High School age page.
+const HIGH_SCHOOL_EXTRAS: AgeExtras = {
+  hoursTitle: "About 3¼ hours a week, plus your Personalised Tutor",
+  faqTitle: "High School questions",
+  faqs: [
+    {
+      q: "Can we take just one High School certification?",
+      a: "Yes. Each certification can be completed on its own, with its own outcome, artefact and certificate issued via Certifier.",
+    },
+    {
+      q: "Which certification should we start with?",
+      a: "The recommended route is H1, then choose H2, H3 or H4, and finish with H5 after completing two High School certifications.",
+    },
+    {
+      q: "How much time does it take each week?",
+      a: "Three 45-minute live classes a week for six weeks, plus about 40 minutes of self-paced work and a 30-minute milestone clinic in Week 3.",
+    },
+    {
+      q: "How is the capstone assessed?",
+      a: "H5 uses the common rubric plus a portfolio defence: understanding 25%, application 30%, responsible practice 20%, communication 15%, reflection 10%. The pass mark is 70% plus a responsible-use check.",
+    },
+    {
+      q: "Is there a Personalised Tutor?",
+      a: "Yes: personalised guidance and support that adapts to each learner’s pace. Format and access details:",
+      tbc: true,
+    },
+  ],
+  next: {
+    title: "Ready for College & Universities next?",
+    body: "When a learner is ready for advanced technical study, the College & Universities certifications are the next step.",
+    primary: {
+      label: "Explore College & Universities",
+      to: "/learning",
+      search: { stage: "college" },
+      hash: "courses-section",
+    },
+    secondary: { label: "Talk to an advisor", to: "/contact" },
+  },
+};
+
+AGE_EXTRAS.high = HIGH_SCHOOL_EXTRAS;
+AGE_EXTRAS.highschool = HIGH_SCHOOL_EXTRAS;
+
 
 // Elementary age page (/ai-courses/elementary)
 AGE_PAGES["elementary"] = {
