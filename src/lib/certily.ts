@@ -210,6 +210,46 @@ const MIDDLE_SCHOOL_SKILLS: AgeSkills = {
 AGE_SKILLS.middle = MIDDLE_SCHOOL_SKILLS;
 AGE_SKILLS.middleschool = MIDDLE_SCHOOL_SKILLS;
 
+// High School skills are kept separate so the dynamic age route can reuse the
+// same skill-section component without duplicating its rendering logic.
+const HIGH_SCHOOL_SKILLS: AgeSkills = {
+  title: "Five skills for Grades 9–12",
+  intro: "One skill per certification. Each tile links to the full certification below.",
+  accent: "#2F6BFF",
+  badgeText: "#FFFFFF",
+  ink: "#1D4ED8",
+  items: [
+    {
+      code: "H1",
+      title: "Software engineering",
+      body: "Build production-grade Python software with tests, version control and documentation.",
+    },
+    {
+      code: "H2",
+      title: "Machine learning",
+      body: "Train, evaluate and explain models with reliable metrics and error analysis.",
+    },
+    {
+      code: "H3",
+      title: "Generative AI",
+      body: "Use language and multimodal AI responsibly with grounding and human review.",
+    },
+    {
+      code: "H4",
+      title: "Data science",
+      body: "Turn complex datasets into reproducible findings and clear visual stories.",
+    },
+    {
+      code: "H5",
+      title: "AI product & robotics",
+      body: "Design, test and defend an AI product or robotics capstone.",
+    },
+  ],
+};
+
+AGE_SKILLS.high = HIGH_SCHOOL_SKILLS;
+AGE_SKILLS.highschool = HIGH_SCHOOL_SKILLS;
+
 
 export type AgeCert = {
   code: string;
