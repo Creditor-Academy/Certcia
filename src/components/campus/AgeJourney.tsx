@@ -211,6 +211,63 @@ const HIGH_SCHOOL_OUTCOME = {
 OUTCOME.high = HIGH_SCHOOL_OUTCOME;
 OUTCOME.highschool = HIGH_SCHOOL_OUTCOME;
 
+// College & Universities follows U1, one U2/U3/U4 elective, and U5 after
+// the required technical or governance elective has been completed.
+const COLLEGE_UNIVERSITY_ORDER = {
+  title: "U1 → U2/U3/U4 → U5",
+  intro: "Buy one or several; the full pathway is optional.",
+  steps: [
+    {
+      step: "Step 1",
+      title: "U1",
+      body: "Start here: AI and Machine Learning Foundations",
+      image: kidsTablets,
+      bg: "#FFFFFF",
+    },
+    {
+      step: "Step 2",
+      title: "U2 or U3 or U4",
+      body:
+        "Choose: Data Engineering, Analytics and Visualisation · Deep Learning, Computer Vision and NLP · Responsible AI, Governance and Policy",
+      image: dataStory,
+      bg: PEACH,
+    },
+    {
+      step: "Step 3",
+      title: "U5",
+      body: "AI Research, MLOps and Portfolio Capstone",
+      image: kidsFloor,
+      bg: "#FFFFFF",
+    },
+    {
+      step: "Step 4",
+      title: "Showcase",
+      body: "Category completion and badge (full pathway)",
+      image: certificatePhoto,
+      bg: "linear-gradient(135deg,#F4F0FF,#ECE6FF)",
+      badge: true,
+    },
+  ],
+};
+ORDER.college = COLLEGE_UNIVERSITY_ORDER;
+ORDER.collegeuniversity = COLLEGE_UNIVERSITY_ORDER;
+
+const COLLEGE_UNIVERSITY_OUTCOME = {
+  kicker: "Portfolio outcome",
+  title: "What your learner finishes with",
+  intro: "Technical/policy portfolio, reproducible evidence and viva.",
+  items: [
+    { code: "U1", text: "Code, experiment log, technical report and viva" },
+    { code: "U2", text: "Data model, pipeline, quality checks and dashboard" },
+    { code: "U3", text: "Notebook, architecture explanation and evaluation" },
+    { code: "U4", text: "Impact assessment, policy memo and presentation" },
+    { code: "U5", text: "Research/deployment artefact, README, poster and viva" },
+  ],
+  image: familyLaptop,
+};
+OUTCOME.college = COLLEGE_UNIVERSITY_OUTCOME;
+OUTCOME.collegeuniversity = COLLEGE_UNIVERSITY_OUTCOME;
+
 export function AgeOrderSection({ slug }: { slug: string }) {
   const d = ORDER[slug];
   if (!d) return null;
