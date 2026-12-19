@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { ChevronDown, Menu, ShoppingCart, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useCart } from "@/lib/CartContext";
-import logoImg from "@/assets/certily/logo.png";
+import logoImg from "@/assets/certily/logo.webp";
 
 const AGE_GROUPS: { label: string; dot: string; to: any }[] = [
   { label: "Pre-elementary", dot: "bg-[#FF6B4A]", to: "/ai-courses/pre-elementary" },
@@ -52,25 +52,25 @@ export function Navbar() {
     <header className="fixed inset-x-0 top-0 z-50 border-b border-[#E4E2F0] bg-white/95 backdrop-blur-md">
       <div className="mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
         {/* Logo */}
-<Link to="/" aria-label="Certcia home" className="flex shrink-0 items-center gap-2.5">
-  <img
-    src={logoImg}
-    alt=""
-    width={36}
-    height={36}
-    decoding="async"
-    draggable={false}
-    className="h-9 w-9 rounded-[10px] object-cover"
-  />
-  <span className="font-display text-[22px] font-extrabold tracking-tight text-[#0D0C1D]">
-    Certcia
-  </span>
-  <span className="hidden text-[9px] font-bold uppercase leading-tight tracking-[0.14em] text-[#5A5872] sm:block">
-    Skill-based AI
-    <br />
-    Academy
-  </span>
-</Link>
+        <Link to="/" aria-label="Certcia home" className="flex shrink-0 items-center gap-2.5">
+          <img
+            src={logoImg}
+            alt=""
+            width={36}
+            height={36}
+            decoding="async"
+            draggable={false}
+            className="h-9 w-9 rounded-[10px] object-cover"
+          />
+          <span className="font-display text-[22px] font-extrabold tracking-tight text-[#0D0C1D]">
+            Certcia
+          </span>
+          <span className="hidden text-[9px] font-bold uppercase leading-tight tracking-[0.14em] text-[#5A5872] sm:block">
+            Skill-based AI
+            <br />
+            Academy
+          </span>
+        </Link>
 
         {/* Desktop links */}
         <nav className="hidden items-center gap-0.5 lg:flex">
@@ -82,7 +82,9 @@ export function Navbar() {
               className={cn(NAV_ITEM, "text-[#1C1D1F] hover:bg-[#F7F8FC]")}
             >
               Who is learning?
-              <ChevronDown className={cn("h-3.5 w-3.5 transition-transform", whoOpen && "rotate-180")} />
+              <ChevronDown
+                className={cn("h-3.5 w-3.5 transition-transform", whoOpen && "rotate-180")}
+              />
             </button>
             {whoOpen && (
               <div className="absolute left-0 top-full mt-2 w-64 rounded-2xl border border-[#E4E2F0] bg-white p-2 shadow-[0_16px_48px_-16px_rgba(15,21,51,0.18)]">

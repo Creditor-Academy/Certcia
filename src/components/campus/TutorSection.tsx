@@ -1,7 +1,7 @@
 import { Check } from "lucide-react";
-import stepLive from "@/assets/certily/step-2-learn-live.png";
+import stepLive from "@/assets/certily/step-2-learn-live.webp";
 
-// Optional mascot: shows once src/assets/certily/tutor-robot.png (or .webp) exists.
+// Optional mascot: shows once src/assets/certily/tutor-robot.webp exists.
 const robotFiles = import.meta.glob("@/assets/certily/tutor-robot.{png,webp}", {
   eager: true,
   import: "default",
@@ -52,14 +52,16 @@ export function TutorSection() {
 
         {/* RIGHT: text */}
         <div>
-          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#C2410C]">Personalised Tutor</p>
+          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#C2410C]">
+            Personalised Tutor
+          </p>
           <h2 className="mt-3 max-w-md font-display text-3xl font-extrabold leading-tight tracking-tight text-[#0D0C1D] sm:text-4xl">
             Guidance that adapts to every learner’s pace
           </h2>
           <p className="mt-4 max-w-lg text-sm leading-relaxed text-[#5A5872] sm:text-base">
-            Alongside live classes, each learner gets a Personalised Tutor: personalised guidance and support that
-            adapts to their pace, helping them practise, get unstuck and keep moving towards their project and
-            certificate.
+            Alongside live classes, each learner gets a Personalised Tutor: personalised guidance
+            and support that adapts to their pace, helping them practise, get unstuck and keep
+            moving towards their project and certificate.
           </p>
 
           <ul className="mt-6 space-y-3">

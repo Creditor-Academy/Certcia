@@ -1,5 +1,4 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { lazy, Suspense } from "react";
 import { HeroSection } from "@/components/campus/HeroSection";
 import { StatsBand } from "@/components/campus/StatsBand";
 import { IdeaSection } from "@/components/campus/IdeaSection";
@@ -9,41 +8,14 @@ import { SkillsJourneySection } from "@/components/campus/SkillsJourneySection";
 import { WhatTheyMakeSection } from "@/components/campus/WhatTheyMakeSection";
 import { CertifierSection } from "@/components/campus/CertifierSection";
 import { TutorSection } from "@/components/campus/TutorSection";
-import { WhyCertilySection } from "@/components/campus/WhyCertilySection";
+import { WhyCertciaSection } from "@/components/campus/WhyCertciaSection";
 import { HoursSection } from "@/components/campus/HoursSection";
 import { SafetySection } from "@/components/campus/SafetySection";
 import { PackagesSection } from "@/components/campus/PackagesSection";
 import { FrameworksSection } from "@/components/campus/FrameworksSection";
 import { FaqSection } from "@/components/campus/FaqSection";
 import { CtaBanner } from "@/components/campus/CtaBanner";
-import { DeferredMount } from "@/components/seo/DeferredMount";
 import { pageHead } from "@/lib/seo";
-
-const CampusExploreSection = lazy(() =>
-  import("@/components/campus/CampusExploreSection").then((m) => ({
-    default: m.CampusExploreSection,
-  })),
-);
-const VMentorSection = lazy(() =>
-  import("@/components/campus/VMentorSection").then((m) => ({
-    default: m.VMentorSection,
-  })),
-);
-const PathwayBannersSection = lazy(() =>
-  import("@/components/campus/PathwayBannersSection").then((m) => ({
-    default: m.PathwayBannersSection,
-  })),
-);
-const HomeStatsSection = lazy(() =>
-  import("@/components/campus/HomeStatsSection").then((m) => ({
-    default: m.HomeStatsSection,
-  })),
-);
-const TrustLogosMarquee = lazy(() =>
-  import("@/components/campus/TrustLogosMarquee").then((m) => ({
-    default: m.TrustLogosMarquee,
-  })),
-);
 
 export const Route = createFileRoute("/")({
   head: () =>
@@ -56,102 +28,25 @@ export const Route = createFileRoute("/")({
   component: Home,
 });
 
-const BOARDS = [
-  "CSTA and AI4K12",
-  "England Computing",
-  "CBSE AI",
-  "DigComp",
-  "IB",
-  "Cambridge",
-  "Pearson Edexcel",
-  "AP College Board",
-  "Australia Digital Technologies",
-  "UNESCO AI",
-];
-
-const HEADING_REPEATS = Array(8).fill(
-  "Curriculum Aligned with Leading Global Education Standards"
-);
-const BOARDS_REPEATS = [...BOARDS, ...BOARDS, ...BOARDS, ...BOARDS];
-
-function BoardStrip() {
-  return (
-    <div className="border-y border-[#1E2652] bg-[#0F1533] py-4 sm:py-4.5 overflow-hidden">
-      {/* Row 1: Continuous Heading Marquee */}
-      <div
-        className="relative overflow-hidden mb-2 sm:mb-2.5"
-        style={{
-          maskImage: "linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent)",
-          WebkitMaskImage: "linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent)",
-        }}
-      >
-        <div
-          className="flex w-max items-center hover:[animation-play-state:paused]"
-          style={{ animation: "marquee-reverse 32s linear infinite" }}
-        >
-          {HEADING_REPEATS.map((text, index) => (
-            <div key={`heading-${index}`} className="flex items-center shrink-0">
-              <span className="text-[10.5px] sm:text-[11px] font-semibold uppercase tracking-[0.28em] text-[#C9C4FF]/90 whitespace-nowrap">
-                {text}
-              </span>
-              <span className="mx-5 sm:mx-6 select-none font-light text-white/15 text-xs" aria-hidden>
-                |
-              </span>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      {/* Row 2: Continuous Standards Marquee with vertical line dividers */}
-      <div
-        className="relative overflow-hidden"
-        style={{
-          maskImage: "linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent)",
-          WebkitMaskImage: "linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent)",
-        }}
-      >
-        <div
-          className="flex w-max items-center hover:[animation-play-state:paused]"
-          style={{ animation: "marquee 26s linear infinite" }}
-        >
-          {BOARDS_REPEATS.map((name, index) => (
-            <div key={`${name}-${index}`} className="flex items-center shrink-0">
-              <span className="whitespace-nowrap text-[13.5px] sm:text-[14.5px] font-medium text-white/90 transition-colors hover:text-white">
-                {name}
-              </span>
-              <span className="mx-5 sm:mx-6 select-none font-light text-white/15 text-sm" aria-hidden>
-                |
-              </span>
-            </div>
-          ))}
-        </div>
-      </div>
-    </div>
-  );
-}
-
 function Home() {
   return (
     <div className="overflow-x-hidden bg-[#F7F8FC]">
       <HeroSection />
       <StatsBand />
       <IdeaSection />
-     <AgeGroupsSection />
-     <HowItWorksSection />
-     <SkillsJourneySection />
-     <WhatTheyMakeSection />
-     <CertifierSection />
-     <TutorSection />
-     <WhyCertilySection />
-     <HoursSection />
-    <SafetySection />
-    <PackagesSection />
-    <FrameworksSection />
-    <FaqSection />
-    <CtaBanner />
-      <Suspense fallback={<div className="min-h-screen bg-[#EEEEF8]" aria-hidden />}>
-        
-      </Suspense>
+      <AgeGroupsSection />
+      <HowItWorksSection />
+      <SkillsJourneySection />
+      <WhatTheyMakeSection />
+      <CertifierSection />
+      <TutorSection />
+      <WhyCertciaSection />
+      <HoursSection />
+      <SafetySection />
+      <PackagesSection />
+      <FrameworksSection />
+      <FaqSection />
+      <CtaBanner />
     </div>
   );
 }

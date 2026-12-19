@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import fallbackPhoto from "@/assets/certily/hero-teens-robot.png";
+import fallbackPhoto from "@/assets/certily/hero-teens-robot.webp";
 
 // Drop-in photo: add frameworks-photo.png (or .webp / .jpg) to src/assets/certily/
 // and it replaces the stand-in automatically.
@@ -43,8 +43,8 @@ export function FrameworksSection() {
             Designed around the overlap of major frameworks
           </h2>
           <p className="mt-4 max-w-lg text-sm leading-relaxed text-[#5A5872] sm:text-base">
-            Every certification carries a syllabus-alignment intent, mapped against ten frameworks used by schools
-            around the world.
+            Every certification carries a syllabus-alignment intent, mapped against ten frameworks
+            used by schools around the world.
           </p>
 
           <div className="mt-6 flex flex-wrap gap-2.5">
@@ -67,9 +67,11 @@ export function FrameworksSection() {
               !
             </span>
             <p className="text-xs leading-relaxed text-[#6B5300]">
-              <strong className="font-bold text-[#3B2A00]">Coverage mapping, not a formal equivalency claim.</strong>{" "}
-              This is a common-core coverage matrix. Local board examinations remain outside the Certily certificate
-              unless separately approved.
+              <strong className="font-bold text-[#3B2A00]">
+                Coverage mapping, not a formal equivalency claim.
+              </strong>{" "}
+              This is a common-core coverage matrix. Local board examinations remain outside the
+              Certcia certificate unless separately approved.
             </p>
           </div>
 

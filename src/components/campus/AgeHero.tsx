@@ -3,11 +3,11 @@ import { Award, Code, Sparkles } from "lucide-react";
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import { AGE_PAGES } from "@/lib/certily";
-import kidsFloor from "@/assets/certily/hero-kids-floor.png";
-import kidsTablets from "@/assets/certily/step-1-choose.png";
-import pictureAlgorithm from "@/assets/certily/make-picture-algorithm.png";
-import dataStory from "@/assets/certily/make-data-story.png";
-import teensRobot from "@/assets/certily/hero-teens-robot.png";
+import kidsFloor from "@/assets/certily/hero-kids-floor.webp";
+import kidsTablets from "@/assets/certily/step-1-choose.webp";
+import pictureAlgorithm from "@/assets/certily/make-picture-algorithm.webp";
+import dataStory from "@/assets/certily/make-data-story.webp";
+import teensRobot from "@/assets/certily/hero-teens-robot.webp";
 
 // Drop-in photos for Elementary: add el-hero-robot and el-hero-data (.png, .webp or .jpg)
 // to src/assets/certily/ and they replace the stand-ins automatically.
@@ -39,8 +39,16 @@ IMAGES.middleschool = MIDDLE_SCHOOL_IMAGES;
 
 // Icon and colours of the floating certification card for each age page.
 const STYLES: Record<string, { icon: ReactNode; iconColor: string; glow: string }> = {
-  "pre-elementary": { icon: <Sparkles className="h-5 w-5" />, iconColor: "#C2410C", glow: "rgba(255,122,89,0.15)" },
-  elementary: { icon: <Code className="h-5 w-5" />, iconColor: "#B45309", glow: "rgba(253,185,47,0.22)" },
+  "pre-elementary": {
+    icon: <Sparkles className="h-5 w-5" />,
+    iconColor: "#C2410C",
+    glow: "rgba(255,122,89,0.15)",
+  },
+  elementary: {
+    icon: <Code className="h-5 w-5" />,
+    iconColor: "#B45309",
+    glow: "rgba(253,185,47,0.22)",
+  },
 };
 const MIDDLE_SCHOOL_STYLE = {
   icon: <Code className="h-5 w-5" />,
@@ -130,7 +138,9 @@ export function AgeHero({ slug }: { slug: string }) {
             {page.title}
           </h1>
 
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-[#5A5872] sm:text-lg">{page.body}</p>
+          <p className="mt-6 max-w-xl text-base leading-relaxed text-[#5A5872] sm:text-lg">
+            {page.body}
+          </p>
 
           <div className="mt-6 flex flex-wrap gap-2">
             {page.chips.map((c) => (

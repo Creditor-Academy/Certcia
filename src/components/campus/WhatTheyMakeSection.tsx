@@ -1,25 +1,34 @@
 import { MAKES } from "@/lib/certily";
-import stepChoose from "@/assets/certily/step-1-choose.png";
-import pictureAlgorithm from "@/assets/certily/make-picture-algorithm.png";
-import dataStory from "@/assets/certily/make-data-story.png";
-import sensorPrototype from "@/assets/certily/make-sensor-prototype.png";
-import capstoneDefence from "@/assets/certily/make-capstone-defence.png";
-import aiWorkflow from "@/assets/certily/make-ai-workflow.png";
+import stepChoose from "@/assets/certily/step-1-choose.webp";
+import pictureAlgorithm from "@/assets/certily/make-picture-algorithm.webp";
+import dataStory from "@/assets/certily/make-data-story.webp";
+import sensorPrototype from "@/assets/certily/make-sensor-prototype.webp";
+import capstoneDefence from "@/assets/certily/make-capstone-defence.webp";
+import aiWorkflow from "@/assets/certily/make-ai-workflow.webp";
 
 // Same order as MAKES in src/lib/certily.ts
-const MAKE_IMAGES = [pictureAlgorithm, stepChoose, dataStory, sensorPrototype, capstoneDefence, aiWorkflow];
+const MAKE_IMAGES = [
+  pictureAlgorithm,
+  stepChoose,
+  dataStory,
+  sensorPrototype,
+  capstoneDefence,
+  aiWorkflow,
+];
 
 export function WhatTheyMakeSection() {
   return (
     <section className="bg-[linear-gradient(135deg,#5B4CF5_0%,#8F4FE5_30%,#E8478B_65%,#FF7A59_100%)] py-16 text-white sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-white/90">What your child will make</p>
+        <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-white/90">
+          What your child will make
+        </p>
         <h2 className="mt-3 max-w-xl font-display text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">
           Every certification ends with something real
         </h2>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white/90 sm:text-base">
-          A picture algorithm, a working game, a data story, a prototype, a capstone. Learners present it, explain
-          it and keep it in their portfolio.
+          A picture algorithm, a working game, a data story, a prototype, a capstone. Learners
+          present it, explain it and keep it in their portfolio.
         </p>
 
         <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

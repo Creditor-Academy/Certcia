@@ -3,8 +3,8 @@ import { Award } from "lucide-react";
 import type { ReactNode } from "react";
 import { AGE_CERTS } from "@/lib/certily";
 import { PHOTOS } from "@/components/campus/AgeSkills";
-import fallbackPathway from "@/assets/certily/hero-teens-robot.png";
-import liveClass from "@/assets/certily/step-2-learn-live.png"; 
+import fallbackPathway from "@/assets/certily/hero-teens-robot.webp";
+import liveClass from "@/assets/certily/step-2-learn-live.webp";
 
 // Drop-in photo for the pathway card: add pre-pathway (.png, .webp or .jpg) to src/assets/certily/.
 const pathwayFiles = import.meta.glob("@/assets/certily/pre-pathway.{png,webp,jpg}", {
@@ -20,7 +20,9 @@ PATHWAY_PHOTOS.middleschool = fallbackPathway;
 
 function Label({ children }: { children: ReactNode }) {
   return (
-    <p className="mt-4 text-[9px] font-bold uppercase tracking-[0.14em] text-[#8E8BB0]">{children}</p>
+    <p className="mt-4 text-[9px] font-bold uppercase tracking-[0.14em] text-[#8E8BB0]">
+      {children}
+    </p>
   );
 }
 
@@ -32,11 +34,18 @@ export function AgeCertsSection({ slug }: { slug: string }) {
   return (
     <section className="bg-[#F5F3FF] py-16 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        <p className="text-[11px] font-bold uppercase tracking-[0.18em]" style={{ color: data.ink }}>The certifications</p>
+        <p
+          className="text-[11px] font-bold uppercase tracking-[0.18em]"
+          style={{ color: data.ink }}
+        >
+          The certifications
+        </p>
         <h2 className="mt-3 max-w-2xl font-display text-3xl font-extrabold leading-tight tracking-tight text-[#0D0C1D] sm:text-4xl">
           {data.title}
         </h2>
-        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#5A5872] sm:text-base">{data.intro}</p>
+        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#5A5872] sm:text-base">
+          {data.intro}
+        </p>
 
         <div className="cert-cards mt-10">
           {data.items.map((c, i) => (
@@ -68,7 +77,10 @@ export function AgeCertsSection({ slug }: { slug: string }) {
               <div className="h-1" style={{ backgroundColor: data.accent }} />
 
               <div className="flex flex-1 flex-col p-5">
-                <p className="text-[10px] font-bold uppercase tracking-[0.14em]" style={{ color: data.ink }}>
+                <p
+                  className="text-[10px] font-bold uppercase tracking-[0.14em]"
+                  style={{ color: data.ink }}
+                >
                   {data.eyebrow} · {c.code}
                 </p>
                 <h3 className="mt-1.5 font-display text-[18px] font-extrabold leading-snug text-[#0D0C1D]">
@@ -81,7 +93,10 @@ export function AgeCertsSection({ slug }: { slug: string }) {
                 <Label>{c.modules.length} modules</Label>
                 <ol className="mt-2 space-y-1.5">
                   {c.modules.map((m, n) => (
-                    <li key={m} className="flex items-start gap-2 text-[12.5px] leading-snug text-[#0D0C1D]">
+                    <li
+                      key={m}
+                      className="flex items-start gap-2 text-[12.5px] leading-snug text-[#0D0C1D]"
+                    >
                       <span
                         className="mt-px flex h-4 w-4 shrink-0 items-center justify-center rounded-full text-[9px] font-extrabold"
                         style={{ backgroundColor: data.accent, color: data.badgeText }}
@@ -96,7 +111,9 @@ export function AgeCertsSection({ slug }: { slug: string }) {
                 {c.outcomes && (
                   <>
                     <Label>Learning outcomes</Label>
-                    <p className="mt-1 text-[12.5px] leading-relaxed text-[#5A5872]">{c.outcomes}</p>
+                    <p className="mt-1 text-[12.5px] leading-relaxed text-[#5A5872]">
+                      {c.outcomes}
+                    </p>
                   </>
                 )}
 
@@ -127,8 +144,12 @@ export function AgeCertsSection({ slug }: { slug: string }) {
                     ["To pass", data.toPass],
                   ].map(([k, v]) => (
                     <div key={k}>
-                      <p className="text-[8px] font-bold uppercase tracking-[0.14em] text-[#8E8BB0]">{k}</p>
-                      <p className="mt-0.5 text-[10.5px] font-semibold leading-snug text-[#0D0C1D]">{v}</p>
+                      <p className="text-[8px] font-bold uppercase tracking-[0.14em] text-[#8E8BB0]">
+                        {k}
+                      </p>
+                      <p className="mt-0.5 text-[10.5px] font-semibold leading-snug text-[#0D0C1D]">
+                        {v}
+                      </p>
                     </div>
                   ))}
                 </div>
@@ -155,7 +176,10 @@ export function AgeCertsSection({ slug }: { slug: string }) {
           {/* Full pathway card */}
           <article
             className="flex flex-col overflow-hidden rounded-2xl"
-            style={{ backgroundColor: data.pathwayBg ?? "#FFF1EB", border: `1px solid ${data.line}` }}
+            style={{
+              backgroundColor: data.pathwayBg ?? "#FFF1EB",
+              border: `1px solid ${data.line}`,
+            }}
           >
             <img
               src={PATHWAY_PHOTOS[slug]}
@@ -167,16 +191,18 @@ export function AgeCertsSection({ slug }: { slug: string }) {
             />
             <div className="h-1" style={{ backgroundColor: data.accent }} />
             <div className="flex flex-1 flex-col p-5">
-              <p className="text-[10px] font-bold uppercase tracking-[0.14em]" style={{ color: data.ink }}>
+              <p
+                className="text-[10px] font-bold uppercase tracking-[0.14em]"
+                style={{ color: data.ink }}
+              >
                 {data.pathway.eyebrow}
               </p>
               <h3 className="mt-1.5 font-display text-[18px] font-extrabold leading-snug text-[#0D0C1D]">
                 {data.pathway.title}
               </h3>
-              <p className="mt-2 text-[12.5px] leading-relaxed text-[#5A5872]">{data.pathway.body}</p>
-              <span className="mt-3 inline-block self-start rounded-md border border-[#F2CF5B] bg-[#FFF3C4] px-2 py-1 text-[9px] font-bold uppercase tracking-wide text-[#7A5A00]">
-                Price placeholder
-              </span>
+              <p className="mt-2 text-[12.5px] leading-relaxed text-[#5A5872]">
+                {data.pathway.body}
+              </p>
               {/* Temporary target: change to /pathways when it exists */}
               <Link
                 to="/learning"

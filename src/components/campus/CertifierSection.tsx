@@ -1,7 +1,7 @@
 import { Award, Check, Share2 } from "lucide-react";
 import type { ReactNode } from "react";
-import logoImg from "@/assets/certily/logo.png";
-import certifierLogo from "@/assets/certily/certifier-logo.png";
+import logoImg from "@/assets/certily/logo.webp";
+import certifierLogo from "@/assets/certily/certifier-logo.webp";
 
 const POINTS: { icon: ReactNode; title: string; body: string }[] = [
   {
@@ -38,15 +38,17 @@ export function CertifierSection() {
       <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16">
         {/* LEFT */}
         <div>
-          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#B9B2FF]">Certified by Certifier</p>
+          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#B9B2FF]">
+            Certified by Certifier
+          </p>
           <h2 className="mt-3 max-w-md font-display text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">
             Every certificate is a verifiable digital credential
           </h2>
           <p className="mt-4 max-w-lg text-sm leading-relaxed text-white/75 sm:text-base">
-            When a learner passes a certification, Certily issues their certificate through{" "}
-            <strong className="font-semibold text-white">Certifier</strong> as a verifiable digital credential.
-            Learners can share it on LinkedIn, add it to a portfolio or send it to a school, so anyone can check it
-            is genuine.
+            When a learner passes a certification, Certcia issues their certificate through{" "}
+            <strong className="font-semibold text-white">Certifier</strong> as a verifiable digital
+            credential. Learners can share it on LinkedIn, add it to a portfolio or send it to a
+            school, so anyone can check it is genuine.
           </p>
 
           <div className="mt-7 grid gap-3 sm:grid-cols-3">
@@ -78,10 +80,12 @@ export function CertifierSection() {
               <div className="mt-5 flex items-center justify-between gap-3">
                 <div className="flex items-center gap-2">
                   <img src={logoImg} alt="" className="h-7 w-7 rounded-lg object-cover" />
-                  <span className="font-display text-lg font-extrabold">Certily</span>
+                  <span className="font-display text-lg font-extrabold">Certcia</span>
                 </div>
                 <div className="flex items-center gap-2 rounded-lg bg-[#1F1B5C] px-3 py-1.5">
-                  <span className="text-[8px] font-bold uppercase tracking-[0.12em] text-white/85">Issued via</span>
+                  <span className="text-[8px] font-bold uppercase tracking-[0.12em] text-white/85">
+                    Issued via
+                  </span>
                   <img src={certifierLogo} alt="Certifier" className="h-3.5 w-auto" />
                 </div>
               </div>
@@ -89,20 +93,26 @@ export function CertifierSection() {
               <p className="mt-6 text-[10px] font-bold uppercase tracking-[0.16em] text-[#5A5872]">
                 Certificate of achievement · Sample
               </p>
-              <p className="mt-2 font-display text-3xl font-extrabold sm:text-[32px]">[Learner name]</p>
-              <p className="mt-1 text-xs text-[#5A5872]">has successfully completed the 20-hour skill certification</p>
+              <p className="mt-2 font-display text-3xl font-extrabold sm:text-[32px]">
+                [Learner name]
+              </p>
+              <p className="mt-1 text-xs text-[#5A5872]">
+                has successfully completed the 20-hour skill certification
+              </p>
               <p className="mt-3 font-display text-base font-bold leading-snug text-[#4F3BE0] sm:text-[17px]">
                 M1 · Python Foundations and Computational Thinking
               </p>
               <p className="mt-2 text-[10.5px] leading-relaxed text-[#5A5872]">
-                Middle School · 14 h live · 4 h self-paced · 2 h project · rubric ≥ 70% · responsible-use check ✓
+                Middle School · 14 h live · 4 h self-paced · 2 h project · rubric ≥ 70% ·
+                responsible-use check ✓
               </p>
 
               <div className="mt-6 flex items-end justify-between gap-4">
                 <div>
                   <p className="text-[11px] font-bold">Verifiable digital credential</p>
                   <p className="mt-1.5 flex flex-wrap items-center gap-1.5 text-[10px] text-[#5A5872]">
-                    Credential ID <SampleChip>SAMPLE</SampleChip> · Issue date <SampleChip>SAMPLE</SampleChip>
+                    Credential ID <SampleChip>SAMPLE</SampleChip> · Issue date{" "}
+                    <SampleChip>SAMPLE</SampleChip>
                   </p>
                 </div>
                 <div className="flex shrink-0 items-center gap-3">
@@ -116,7 +126,10 @@ export function CertifierSection() {
                   />
                   <span
                     className="flex h-16 w-16 items-center justify-center rounded-full p-[5px]"
-                    style={{ background: "conic-gradient(#FF6B4A, #FDB92F, #14B8A6, #2F6BFF, #8B5CF6, #FF6B4A)" }}
+                    style={{
+                      background:
+                        "conic-gradient(#FF6B4A, #FDB92F, #14B8A6, #2F6BFF, #8B5CF6, #FF6B4A)",
+                    }}
                   >
                     <span className="flex h-full w-full items-center justify-center rounded-full bg-white text-center text-[8px] font-extrabold leading-tight tracking-wide text-[#4F3BE0]">
                       SKILL

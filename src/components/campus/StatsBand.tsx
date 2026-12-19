@@ -10,7 +10,7 @@ const STATS = [
 
 export function StatsBand() {
   return (
-    <section aria-label="Certily at a glance" className="bg-[#1A1145] text-white">
+    <section aria-label="Certcia at a glance" className="bg-[#1A1145] text-white">
       <div className="mx-auto max-w-7xl px-4 py-7 sm:px-6">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
           {/* Left: numbers */}
@@ -18,7 +18,9 @@ export function StatsBand() {
             {STATS.map((s, i) => (
               <div key={s.label} className="flex items-center gap-x-5">
                 <div className="flex items-baseline gap-2">
-                  <span className={cn("font-display text-2xl font-extrabold sm:text-[28px]", s.color)}>
+                  <span
+                    className={cn("font-display text-2xl font-extrabold sm:text-[28px]", s.color)}
+                  >
                     {s.value}
                   </span>
                   <span className="text-xs font-semibold sm:text-[13px]">{s.label}</span>
@@ -51,10 +53,15 @@ export function StatsBand() {
 
         {/* Age groups row */}
         <div className="mt-6 flex flex-col gap-3 border-t border-white/10 pt-5 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-white/50">The 6 age groups</p>
+          <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-white/50">
+            The 6 age groups
+          </p>
           <div className="flex flex-wrap gap-2 sm:justify-end">
             {AGE_GROUPS.map((g) => (
-              <span key={g.label} className={cn("rounded-full px-3.5 py-1.5 text-xs font-bold", g.cls)}>
+              <span
+                key={g.label}
+                className={cn("rounded-full px-3.5 py-1.5 text-xs font-bold", g.cls)}
+              >
                 {g.label}
               </span>
             ))}
