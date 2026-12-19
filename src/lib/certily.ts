@@ -147,6 +147,24 @@ AGE_PAGES.middle = MIDDLE_SCHOOL_PAGE;
 // Keep the requested /ai-courses/middleschool URL and the existing middle slug in sync.
 AGE_PAGES.middleschool = MIDDLE_SCHOOL_PAGE;
 
+// High School page content used by the dynamic /ai-courses/$age route.
+const HIGH_SCHOOL_PAGE: AgePage = {
+  label: "High School",
+  range: "Grades 9–12",
+  title: "AI and machine learning courses for High School (Grades 9–12)",
+  body:
+    "High School learners move from programming foundations to building and defending real AI systems. Across five certifications, they engineer software, evaluate machine-learning models, work with generative AI and media, analyse scientific and social data, and finish with a portfolio capstone that proves what they can do.",
+  chips: ["Grades 9–12", "5 certifications", "20 hours each", "6 weeks each", "100-hour pathway"],
+  certCard: { title: "5 developer certifications", sub: "H1 to H5 · 20 hours each" },
+  seoTitle: "AI & Machine Learning Courses for Grades 9–12 | Certcia",
+  seoDescription:
+    "Software engineering, machine learning, GenAI and data science certifications for Grades 9–12, ending in a portfolio capstone defence.",
+};
+
+AGE_PAGES.high = HIGH_SCHOOL_PAGE;
+// Keep the requested /ai-courses/highschool URL and the existing high slug in sync.
+AGE_PAGES.highschool = HIGH_SCHOOL_PAGE;
+
 
 export type AgeSkills = {
   title: string;
