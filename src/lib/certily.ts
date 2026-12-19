@@ -147,6 +147,24 @@ AGE_PAGES.middle = MIDDLE_SCHOOL_PAGE;
 // Keep the requested /ai-courses/middleschool URL and the existing middle slug in sync.
 AGE_PAGES.middleschool = MIDDLE_SCHOOL_PAGE;
 
+// High School page content used by the dynamic /ai-courses/$age route.
+const HIGH_SCHOOL_PAGE: AgePage = {
+  label: "High School",
+  range: "Grades 9–12",
+  title: "AI and machine learning courses for High School (Grades 9–12)",
+  body:
+    "High School learners move from programming foundations to building and defending real AI systems. Across five certifications, they engineer software, evaluate machine-learning models, work with generative AI and media, analyse scientific and social data, and finish with a portfolio capstone that proves what they can do.",
+  chips: ["Grades 9–12", "5 certifications", "20 hours each", "6 weeks each", "100-hour pathway"],
+  certCard: { title: "5 developer certifications", sub: "H1 to H5 · 20 hours each" },
+  seoTitle: "AI & Machine Learning Courses for Grades 9–12 | Certcia",
+  seoDescription:
+    "Software engineering, machine learning, GenAI and data science certifications for Grades 9–12, ending in a portfolio capstone defence.",
+};
+
+AGE_PAGES.high = HIGH_SCHOOL_PAGE;
+// Keep the requested /ai-courses/highschool URL and the existing high slug in sync.
+AGE_PAGES.highschool = HIGH_SCHOOL_PAGE;
+
 
 export type AgeSkills = {
   title: string;
@@ -191,6 +209,46 @@ const MIDDLE_SCHOOL_SKILLS: AgeSkills = {
 
 AGE_SKILLS.middle = MIDDLE_SCHOOL_SKILLS;
 AGE_SKILLS.middleschool = MIDDLE_SCHOOL_SKILLS;
+
+// High School skills are kept separate so the dynamic age route can reuse the
+// same skill-section component without duplicating its rendering logic.
+const HIGH_SCHOOL_SKILLS: AgeSkills = {
+  title: "Five skills for Grades 9–12",
+  intro: "One skill per certification. Each tile links to the full certification below.",
+  accent: "#2F6BFF",
+  badgeText: "#FFFFFF",
+  ink: "#1D4ED8",
+  items: [
+    {
+      code: "H1",
+      title: "Software engineering",
+      body: "Build production-grade Python software with tests, version control and documentation.",
+    },
+    {
+      code: "H2",
+      title: "Machine learning",
+      body: "Train, evaluate and explain models with reliable metrics and error analysis.",
+    },
+    {
+      code: "H3",
+      title: "Generative AI",
+      body: "Use language and multimodal AI responsibly with grounding and human review.",
+    },
+    {
+      code: "H4",
+      title: "Data science",
+      body: "Turn complex datasets into reproducible findings and clear visual stories.",
+    },
+    {
+      code: "H5",
+      title: "AI product & robotics",
+      body: "Design, test and defend an AI product or robotics capstone.",
+    },
+  ],
+};
+
+AGE_SKILLS.high = HIGH_SCHOOL_SKILLS;
+AGE_SKILLS.highschool = HIGH_SCHOOL_SKILLS;
 
 
 export type AgeCert = {
@@ -429,6 +487,115 @@ const MIDDLE_SCHOOL_CERTS: AgeCerts = {
 AGE_CERTS.middle = MIDDLE_SCHOOL_CERTS;
 AGE_CERTS.middleschool = MIDDLE_SCHOOL_CERTS;
 
+// Detailed High School curriculum cards used by the reusable certification section.
+const HIGH_SCHOOL_CERTS: AgeCerts = {
+  eyebrow: "High School",
+  stage: "high",
+  title: "All five High School certifications, in full",
+  intro:
+    "Purpose, modules, skills, assessment evidence and prerequisites for each one. Every certification can be bought on its own and ends with its own certificate, issued via Certifier.",
+  hours: "20 h · 6 weeks",
+  time: "20 h: 14 live · 4 self-paced · 2 project",
+  toPass: "Rubric ≥ 70% + responsible-use check",
+  accent: "#2F6BFF",
+  ink: "#1D4ED8",
+  tint: "#E3ECFF",
+  line: "#C7D7FF",
+  badgeText: "#FFFFFF",
+  pathwayBg: "#EEF3FF",
+  items: [
+    {
+      code: "H1",
+      title: "Applied Python, Algorithms and Software Engineering",
+      purpose:
+        "Engineer production-grade Python software, architect robust object-oriented systems and master algorithmic problem solving.",
+      modules: [
+        "Modular and object-oriented design",
+        "Data structures and algorithms",
+        "Testing, version control and documentation",
+        "Team software project",
+      ],
+      skills: ["Python", "Algorithms", "Testing", "Software design"],
+      evidence: "Repository, requirements, test suite and review record.",
+      forWho: "Grades 9–12",
+      prerequisites: "M1 or equivalent",
+    },
+    {
+      code: "H2",
+      title: "Machine Learning Foundations and Evaluation",
+      purpose:
+        "Master the core mathematics and statistics of machine learning, then rigorously evaluate models with real-world metrics.",
+      modules: [
+        "Features, labels, train/test",
+        "Regression, classification and baselines",
+        "Metrics, overfitting and error analysis",
+        "Applied model and model card",
+      ],
+      skills: ["Machine learning", "Statistics", "Evaluation", "Model cards"],
+      evidence: "Notebook, evaluation report, model card and defence.",
+      forWho: "Grades 9–12",
+      prerequisites: "H1 plus algebra/statistics",
+    },
+    {
+      code: "H3",
+      title: "Generative AI, Language and Media Literacy",
+      purpose:
+        "Investigate generative models and synthetic media, then build ethical tools that ground outputs and involve human review.",
+      modules: [
+        "Language models, prompting and context",
+        "Retrieval, citations and grounding",
+        "Multimodal media, copyright and deepfakes",
+        "Human-in-the-loop product",
+      ],
+      skills: ["Generative AI", "Prompting", "Media literacy", "AI ethics"],
+      evidence: "Prompt matrix, source-grounded artefact and risk register.",
+      forWho: "Grades 9–12",
+      prerequisites: "H1 recommended",
+    },
+    {
+      code: "H4",
+      title: "Data Science for Social and Scientific Problems",
+      purpose:
+        "Turn raw global datasets into defensible findings through reproducible analysis, statistics and data storytelling.",
+      modules: [
+        "Question and data acquisition",
+        "Cleaning and exploration",
+        "Statistics and visual storytelling",
+        "Reproducible report and presentation",
+      ],
+      skills: ["Data science", "Statistics", "Visualisation", "Reproducibility"],
+      evidence: "Notebook, reproducibility checklist, report and dashboard.",
+      forWho: "Grades 9–12",
+      prerequisites: "H1; introductory statistics",
+    },
+    {
+      code: "H5",
+      title: "AI Product Design, Robotics and Capstone",
+      purpose:
+        "Turn AI capabilities into a real-world autonomous or interactive product, then defend the work in a portfolio capstone.",
+      modules: [
+        "Problem discovery and requirements",
+        "Architecture and prototype",
+        "Build, test, safety and accessibility",
+        "Capstone defence and portfolio",
+      ],
+      skills: ["Product design", "Robotics", "Systems", "Capstone defence"],
+      evidence: "Capstone, architecture, impact assessment, user test and defence.",
+      forWho: "Grades 9–12",
+      prerequisites: "Two High School certifications",
+    },
+  ],
+  pathway: {
+    eyebrow: "Full pathway",
+    title: "All five High School certifications",
+    body: "100 hours, five certificates (each issued via Certifier) and a category completion badge.",
+    button: "See the pathway",
+  },
+};
+
+AGE_CERTS.high = HIGH_SCHOOL_CERTS;
+AGE_CERTS.highschool = HIGH_SCHOOL_CERTS;
+
 
 export type AgeExtras = {
   hoursTitle: string;
@@ -515,6 +682,49 @@ const MIDDLE_SCHOOL_EXTRAS: AgeExtras = {
 
 AGE_EXTRAS.middle = MIDDLE_SCHOOL_EXTRAS;
 AGE_EXTRAS.middleschool = MIDDLE_SCHOOL_EXTRAS;
+
+// Supporting information for the High School age page.
+const HIGH_SCHOOL_EXTRAS: AgeExtras = {
+  hoursTitle: "About 3¼ hours a week, plus your Personalised Tutor",
+  faqTitle: "High School questions",
+  faqs: [
+    {
+      q: "Can we take just one High School certification?",
+      a: "Yes. Each certification can be completed on its own, with its own outcome, artefact and certificate issued via Certifier.",
+    },
+    {
+      q: "Which certification should we start with?",
+      a: "The recommended route is H1, then choose H2, H3 or H4, and finish with H5 after completing two High School certifications.",
+    },
+    {
+      q: "How much time does it take each week?",
+      a: "Three 45-minute live classes a week for six weeks, plus about 40 minutes of self-paced work and a 30-minute milestone clinic in Week 3.",
+    },
+    {
+      q: "How is the capstone assessed?",
+      a: "H5 uses the common rubric plus a portfolio defence: understanding 25%, application 30%, responsible practice 20%, communication 15%, reflection 10%. The pass mark is 70% plus a responsible-use check.",
+    },
+    {
+      q: "Is there a Personalised Tutor?",
+      a: "Yes: personalised guidance and support that adapts to each learner’s pace. Format and access details:",
+      tbc: true,
+    },
+  ],
+  next: {
+    title: "Ready for College & Universities next?",
+    body: "When a learner is ready for advanced technical study, the College & Universities certifications are the next step.",
+    primary: {
+      label: "Explore College & Universities",
+      to: "/learning",
+      search: { stage: "college" },
+      hash: "courses-section",
+    },
+    secondary: { label: "Talk to an advisor", to: "/contact" },
+  },
+};
+
+AGE_EXTRAS.high = HIGH_SCHOOL_EXTRAS;
+AGE_EXTRAS.highschool = HIGH_SCHOOL_EXTRAS;
 
 
 // Elementary age page (/ai-courses/elementary)

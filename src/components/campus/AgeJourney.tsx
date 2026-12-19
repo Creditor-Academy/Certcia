@@ -153,6 +153,64 @@ const MIDDLE_SCHOOL_OUTCOME = {
 OUTCOME.middle = MIDDLE_SCHOOL_OUTCOME;
 OUTCOME.middleschool = MIDDLE_SCHOOL_OUTCOME;
 
+// High School follows H1, one H2/H3/H4 elective, and H5 after two
+// High School certifications have been completed.
+const HIGH_SCHOOL_ORDER = {
+  title: "H1 → choose H2/H3/H4 → H5",
+  intro:
+    "Start with H1, choose one elective, then complete H5 after two High School certifications.",
+  steps: [
+    {
+      step: "Step 1",
+      title: "H1",
+      body: "Start with Applied Python, Algorithms and Software Engineering",
+      image: kidsTablets,
+      bg: "#FFFFFF",
+    },
+    {
+      step: "Step 2",
+      title: "H2, H3 or H4",
+      body: "Choose machine learning, generative AI media literacy or data science",
+      image: dataStory,
+      bg: PEACH,
+    },
+    {
+      step: "Step 3",
+      title: "H5",
+      body: "Build an AI product or robotics capstone after two High School certifications",
+      image: kidsFloor,
+      bg: "#FFFFFF",
+    },
+    {
+      step: "Step 4",
+      title: "Defence",
+      body: "Present the portfolio, architecture, impact assessment and evidence",
+      image: certificatePhoto,
+      bg: "linear-gradient(135deg,#EEF3FF,#E4ECFF)",
+      badge: true,
+    },
+  ],
+};
+ORDER.high = HIGH_SCHOOL_ORDER;
+ORDER.highschool = HIGH_SCHOOL_ORDER;
+
+const HIGH_SCHOOL_OUTCOME = {
+  kicker: "Portfolio outcome",
+  title: "What your learner finishes with",
+  intro:
+    "A software repository, machine-learning evidence, grounded GenAI work, reproducible data analysis and a defendable AI product or robotics capstone.",
+  items: [
+    { code: "H1", text: "Repository, requirements, test suite and review record" },
+    { code: "H2", text: "Notebook, evaluation report, model card and defence" },
+    { code: "H3", text: "Prompt matrix, source-grounded artefact and risk register" },
+    { code: "H4", text: "Notebook, reproducibility checklist, report and dashboard" },
+    { code: "H5", text: "Capstone, architecture, impact assessment, user test and defence" },
+  ],
+  image: familyLaptop,
+};
+OUTCOME.high = HIGH_SCHOOL_OUTCOME;
+OUTCOME.highschool = HIGH_SCHOOL_OUTCOME;
+
 export function AgeOrderSection({ slug }: { slug: string }) {
   const d = ORDER[slug];
   if (!d) return null;
