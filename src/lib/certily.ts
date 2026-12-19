@@ -165,6 +165,24 @@ AGE_PAGES.high = HIGH_SCHOOL_PAGE;
 // Keep the requested /ai-courses/highschool URL and the existing high slug in sync.
 AGE_PAGES.highschool = HIGH_SCHOOL_PAGE;
 
+// College & Universities page content used by the dynamic /ai-courses/$age route.
+const COLLEGE_UNIVERSITY_PAGE: AgePage = {
+  label: "College & Universities",
+  range: "Postsecondary",
+  title: "AI and machine learning certifications for College & Universities students",
+  body:
+    "College and university learners build stackable, research-ready AI capability across five certifications. They develop rigorous machine-learning foundations, engineer data pipelines, explore deep learning, evaluate responsible AI and governance, and finish with an MLOps portfolio capstone assessed by viva.",
+  chips: ["Postsecondary", "5 certifications", "20 hours each", "6 weeks each", "100-hour pathway"],
+  certCard: { title: "5 stackable certifications", sub: "U1 to U5 · 20 hours each" },
+  seoTitle: "AI & Machine Learning Certifications for Students | Certcia",
+  seoDescription:
+    "Stackable AI, data engineering, deep learning, responsible AI and MLOps certifications for college and university students, assessed by viva.",
+};
+
+AGE_PAGES.college = COLLEGE_UNIVERSITY_PAGE;
+// Keep the requested /ai-courses/collegeuniversity URL and the existing college slug in sync.
+AGE_PAGES.collegeuniversity = COLLEGE_UNIVERSITY_PAGE;
+
 
 export type AgeSkills = {
   title: string;
