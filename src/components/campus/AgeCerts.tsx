@@ -17,6 +17,8 @@ const PATHWAY_PHOTOS: Record<string, string> = {
 };
 PATHWAY_PHOTOS.middle = fallbackPathway;
 PATHWAY_PHOTOS.middleschool = fallbackPathway;
+PATHWAY_PHOTOS.high = fallbackPathway;
+PATHWAY_PHOTOS.highschool = fallbackPathway;
 
 function Label({ children }: { children: ReactNode }) {
   return (

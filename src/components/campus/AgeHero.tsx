@@ -37,6 +37,16 @@ const MIDDLE_SCHOOL_IMAGES = {
 IMAGES.middle = MIDDLE_SCHOOL_IMAGES;
 IMAGES.middleschool = MIDDLE_SCHOOL_IMAGES;
 
+// High School hero uses the teen and data images to signal software, AI and
+// data work while retaining the same reusable layout as the other age pages.
+const HIGH_SCHOOL_IMAGES = {
+  main: teensRobot,
+  topRight: dataStory,
+  bottomLeft: kidsTablets,
+};
+IMAGES.high = HIGH_SCHOOL_IMAGES;
+IMAGES.highschool = HIGH_SCHOOL_IMAGES;
+
 // Icon and colours of the floating certification card for each age page.
 const STYLES: Record<string, { icon: ReactNode; iconColor: string; glow: string }> = {
   "pre-elementary": {
@@ -57,6 +67,14 @@ const MIDDLE_SCHOOL_STYLE = {
 };
 STYLES.middle = MIDDLE_SCHOOL_STYLE;
 STYLES.middleschool = MIDDLE_SCHOOL_STYLE;
+
+const HIGH_SCHOOL_STYLE = {
+  icon: <Code className="h-5 w-5" />,
+  iconColor: "#1D4ED8",
+  glow: "rgba(47,107,255,0.18)",
+};
+STYLES.high = HIGH_SCHOOL_STYLE;
+STYLES.highschool = HIGH_SCHOOL_STYLE;
 
 function FloatCard({
   icon,

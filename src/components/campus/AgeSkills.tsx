@@ -110,3 +110,9 @@ PHOTOS["elementary"] = [
 const middleSchoolPhotos = [kidsTablets, dataStory, teensRobot, familyLaptop, liveClass];
 PHOTOS.middle = middleSchoolPhotos;
 PHOTOS.middleschool = middleSchoolPhotos;
+
+// High School photos follow the H1–H5 skill order: software, ML, GenAI,
+// data science and the final AI product/robotics capstone.
+const highSchoolPhotos = [kidsTablets, dataStory, teensRobot, familyLaptop, liveClass];
+PHOTOS.high = highSchoolPhotos;
+PHOTOS.highschool = highSchoolPhotos;
