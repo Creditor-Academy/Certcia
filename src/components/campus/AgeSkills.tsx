@@ -1,11 +1,11 @@
 import { AGE_SKILLS } from "@/lib/certily";
-import pictureAlgorithm from "@/assets/certily/make-picture-algorithm.png";
-import kidsTablets from "@/assets/certily/step-1-choose.png";
-import familyLaptop from "@/assets/certily/hero-main.png";
-import kidsFloor from "@/assets/certily/hero-kids-floor.png";
-import liveClass from "@/assets/certily/step-2-learn-live.png";
-import dataStory from "@/assets/certily/make-data-story.png";
-import teensRobot from "@/assets/certily/hero-teens-robot.png";
+import pictureAlgorithm from "@/assets/certily/make-picture-algorithm.webp";
+import kidsTablets from "@/assets/certily/step-1-choose.webp";
+import familyLaptop from "@/assets/certily/hero-main.webp";
+import kidsFloor from "@/assets/certily/hero-kids-floor.webp";
+import liveClass from "@/assets/certily/step-2-learn-live.webp";
+import dataStory from "@/assets/certily/make-data-story.webp";
+import teensRobot from "@/assets/certily/hero-teens-robot.webp";
 
 // Drop-in photos: add pre-p2-block-coding, pre-p3-digital-safety and pre-p5-ai-awareness
 // (.png, .webp or .jpg) to src/assets/certily/ and they replace the stand-ins automatically.
@@ -38,7 +38,12 @@ export function AgeSkillsSection({ slug }: { slug: string }) {
   return (
     <section className="bg-white py-16 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        <p className="text-[11px] font-bold uppercase tracking-[0.18em]" style={{ color: skills.ink ?? "#C2410C" }}>Skills you’ll build</p>
+        <p
+          className="text-[11px] font-bold uppercase tracking-[0.18em]"
+          style={{ color: skills.ink ?? "#C2410C" }}
+        >
+          Skills you’ll build
+        </p>
         <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-[#0D0C1D] sm:text-4xl">
           {skills.title}
         </h2>
@@ -70,7 +75,9 @@ export function AgeSkillsSection({ slug }: { slug: string }) {
               </div>
               <div className="h-1" style={{ backgroundColor: skills.accent }} />
               <div className="flex-1 px-4 pb-5 pt-4">
-                <h3 className="font-display text-[16px] font-bold leading-snug text-[#0D0C1D]">{s.title}</h3>
+                <h3 className="font-display text-[16px] font-bold leading-snug text-[#0D0C1D]">
+                  {s.title}
+                </h3>
                 <p className="mt-1.5 text-[12.5px] leading-relaxed text-[#5A5872]">{s.body}</p>
               </div>
             </a>
@@ -80,7 +87,6 @@ export function AgeSkillsSection({ slug }: { slug: string }) {
     </section>
   );
 }
-
 
 // Elementary photos. Drop-ins: add el-hero-data, el-hero-robot, el-e4-machines and el-e5-genai
 // (.png, .webp or .jpg) to src/assets/certily/ and they replace the stand-ins automatically.
@@ -100,3 +106,7 @@ PHOTOS["elementary"] = [
   elDrop("el-e4-machines") ?? familyLaptop,
   elDrop("el-e5-genai") ?? liveClass,
 ];
+
+const middleSchoolPhotos = [kidsTablets, dataStory, teensRobot, familyLaptop, liveClass];
+PHOTOS.middle = middleSchoolPhotos;
+PHOTOS.middleschool = middleSchoolPhotos;

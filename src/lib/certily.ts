@@ -130,6 +130,23 @@ export const AGE_PAGES: Record<string, AgePage> = {
   },
 };
 
+const MIDDLE_SCHOOL_PAGE: AgePage = {
+  label: "Middle School",
+  range: "Grades 6–8",
+  title: "Python, data and AI courses for Middle School (Grades 6–8)",
+  body:
+    "Middle School is where learners make the jump from blocks to real text code. Starting with Python Foundations, students learn the data pipeline behind AI, run their own model experiments, prototype web and physical-computing projects and build lasting cyber-safety habits. Each certification ends with evidence they can keep: readable code, a clean dataset, a test report or a threat model.",
+  chips: ["Grades 6–8", "5 certifications", "20 hours each", "6 weeks each", "100-hour pathway"],
+  certCard: { title: "5 skill certifications", sub: "M1 to M5 · 20 hours each" },
+  seoTitle: "Python, AI & Data Courses for Grades 6–8",
+  seoDescription:
+    "Live Python, data, AI and cyber-safety certifications for Grades 6–8. Six-week, 20-hour courses where students build real projects.",
+};
+
+AGE_PAGES.middle = MIDDLE_SCHOOL_PAGE;
+// Keep the requested /ai-courses/middleschool URL and the existing middle slug in sync.
+AGE_PAGES.middleschool = MIDDLE_SCHOOL_PAGE;
+
 
 export type AgeSkills = {
   title: string;
@@ -156,6 +173,24 @@ export const AGE_SKILLS: Record<string, AgeSkills> = {
     ],
   },
 };
+
+const MIDDLE_SCHOOL_SKILLS: AgeSkills = {
+  title: "Five skills for Grades 6–8",
+  intro: "One skill per certification. Each tile links to the full certification below.",
+  accent: "#14B8A6",
+  badgeText: "#FFFFFF",
+  ink: "#0F766E",
+  items: [
+    { code: "M1", title: "Python programming", body: "Transition to text programming and systematic problem solving." },
+    { code: "M2", title: "Data literacy", body: "Teach the data pipeline that supports AI." },
+    { code: "M3", title: "How AI works", body: "Introduce AI through accessible experiments." },
+    { code: "M4", title: "Prototyping", body: "Combine code, interface, sensors or APIs." },
+    { code: "M5", title: "Cyber safety", body: "Build security habits and ethical reasoning." },
+  ],
+};
+
+AGE_SKILLS.middle = MIDDLE_SCHOOL_SKILLS;
+AGE_SKILLS.middleschool = MIDDLE_SCHOOL_SKILLS;
 
 
 export type AgeCert = {
@@ -291,6 +326,109 @@ export const AGE_CERTS: Record<string, AgeCerts> = {
   },
 };
 
+const MIDDLE_SCHOOL_CERTS: AgeCerts = {
+  eyebrow: "Middle School",
+  stage: "middle",
+  title: "All five Middle School certifications, in full",
+  intro:
+    "Purpose, modules, skills, assessment evidence and prerequisites for each one. Every certification can be bought on its own and ends with its own certificate, issued via Certifier.",
+  hours: "20 h · 6 weeks",
+  time: "20 h: 14 live · 4 self-paced · 2 project",
+  toPass: "Rubric ≥ 70% + responsible-use check",
+  accent: "#14B8A6",
+  ink: "#0F766E",
+  tint: "#DDF7F3",
+  line: "#B8EAE3",
+  badgeText: "#FFFFFF",
+  pathwayBg: "#E8F8F5",
+  items: [
+    {
+      code: "M1",
+      title: "Python Foundations and Computational Thinking",
+      purpose: "Transition to text programming and systematic problem solving.",
+      modules: [
+        "Variables and syntax",
+        "Conditions, loops and functions",
+        "Lists, files and debugging",
+        "Mini-project and code review",
+      ],
+      skills: ["Programming", "Algorithms", "Debugging", "Problem solving"],
+      evidence: "Readable Python, data structures, tests, algorithm explanation.",
+      forWho: "Grades 6–8",
+      prerequisites: "Basic typing and maths",
+    },
+    {
+      code: "M2",
+      title: "Data Literacy and Visualisation",
+      purpose: "Teach the data pipeline that supports AI.",
+      modules: [
+        "Data types and collection",
+        "Cleaning and missing values",
+        "Charts and basic statistics",
+        "Data story and peer critique",
+      ],
+      skills: ["Data analysis", "Visualisation", "Bias", "Communication"],
+      evidence: "Clean dataset, chart, data dictionary, limitations.",
+      forWho: "Grades 6–8",
+      prerequisites: "M1 or equivalent",
+    },
+    {
+      code: "M3",
+      title: "How AI Works: Perception, Learning and Language",
+      purpose: "Introduce AI through accessible experiments.",
+      modules: [
+        "Perception and representation",
+        "Training data, labels and classification",
+        "Language, recommendations and GenAI",
+        "Model test and error analysis",
+      ],
+      skills: ["AI4K12 perception", "Learning", "Natural interaction", "Impact"],
+      evidence: "Low-code model experiment, error analysis, concept map.",
+      forWho: "Grades 6–8",
+      prerequisites: "M1 recommended",
+    },
+    {
+      code: "M4",
+      title: "Web, App and Physical-Computing Prototyping",
+      purpose: "Combine code, interface, sensors or APIs.",
+      modules: [
+        "User needs and data flow",
+        "Web/app or microcontroller basics",
+        "APIs, sensors and events",
+        "Prototype test and demo",
+      ],
+      skills: ["Digital solutions", "Systems", "Design", "Coding"],
+      evidence: "Prototype, system diagram, feedback, test report.",
+      forWho: "Grades 6–8",
+      prerequisites: "M1",
+    },
+    {
+      code: "M5",
+      title: "Cyber Safety and Responsible Technology",
+      purpose: "Build security habits and ethical reasoning.",
+      modules: [
+        "Accounts, privacy and phishing",
+        "Networks and common threats",
+        "Secure and inclusive design",
+        "Incident-response scenario and campaign",
+      ],
+      skills: ["Systems", "Security", "Privacy", "Ethics"],
+      evidence: "Threat model, safety checklist, response exercise.",
+      forWho: "Grades 6–8",
+      prerequisites: "None; M1 recommended",
+    },
+  ],
+  pathway: {
+    eyebrow: "Full pathway",
+    title: "All five Middle School certifications",
+    body: "100 hours, five certificates (each issued via Certifier) and a category completion badge.",
+    button: "See the pathway",
+  },
+};
+
+AGE_CERTS.middle = MIDDLE_SCHOOL_CERTS;
+AGE_CERTS.middleschool = MIDDLE_SCHOOL_CERTS;
+
 
 export type AgeExtras = {
   hoursTitle: string;
@@ -340,6 +478,43 @@ export const AGE_EXTRAS: Record<string, AgeExtras> = {
     },
   },
 };
+
+const MIDDLE_SCHOOL_EXTRAS: AgeExtras = {
+  hoursTitle: "About 3¼ hours a week, plus your Personalised Tutor",
+  faqTitle: "Middle School questions",
+  faqs: [
+    {
+      q: "Can we take just one Middle School certification?",
+      a: "Yes. Each one can be completed on its own, with its own outcome, artefact and certificate issued via Certifier.",
+    },
+    {
+      q: "Which certification should we start with?",
+      a: "The recommended order is M1 → M2/M3 → M4/M5. Prerequisites are listed on every certification card above.",
+    },
+    {
+      q: "How much time does it take each week?",
+      a: "Three 45-minute live classes a week for six weeks, plus about 40 minutes of self-paced work and a 30-minute milestone clinic in Week 3.",
+    },
+    {
+      q: "How is it assessed?",
+      a: "A common rubric: understanding 25%, application 30%, responsible practice 20%, communication 15%, reflection 10%. The pass mark is 70% plus a responsible-use check.",
+    },
+    {
+      q: "Is there a Personalised Tutor?",
+      a: "Yes: personalised guidance and support that adapts to each learner’s pace. Format and access details:",
+      tbc: true,
+    },
+  ],
+  next: {
+    title: "Ready for High School next?",
+    body: "When a learner outgrows Middle School, the High School certifications are the next step up.",
+    primary: { label: "Explore High School", to: "/learning", search: { stage: "high" }, hash: "courses-section" },
+    secondary: { label: "Talk to an advisor", to: "/contact" },
+  },
+};
+
+AGE_EXTRAS.middle = MIDDLE_SCHOOL_EXTRAS;
+AGE_EXTRAS.middleschool = MIDDLE_SCHOOL_EXTRAS;
 
 
 // Elementary age page (/ai-courses/elementary)

@@ -2,10 +2,10 @@ import { Link } from "@tanstack/react-router";
 import { Award, Clock, Heart } from "lucide-react";
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
-import heroMain from "@/assets/certily/hero-main.png";
-import heroTeens from "@/assets/certily/hero-teens-robot.png";
-import heroKids from "@/assets/certily/hero-kids-floor.png";
-import certifierLogo from "@/assets/certily/certifier-logo.png";
+import heroMain from "@/assets/certily/hero-main.webp";
+import heroTeens from "@/assets/certily/hero-teens-robot.webp";
+import heroKids from "@/assets/certily/hero-kids-floor.webp";
+import certifierLogo from "@/assets/certily/certifier-logo.webp";
 import { AGE_GROUPS } from "@/lib/certily";
 
 const FACTS = [
@@ -34,7 +34,12 @@ function FloatCard({
         className,
       )}
     >
-      <span className={cn("flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-white sm:h-10 sm:w-10", iconBg)}>
+      <span
+        className={cn(
+          "flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-white sm:h-10 sm:w-10",
+          iconBg,
+        )}
+      >
         {icon}
       </span>
       <span className="leading-tight">
@@ -74,17 +79,24 @@ export function HeroSection() {
           </h1>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-[#5A5872] sm:text-lg">
-            Certily is a skill-based academy. Learners build real AI, coding and data skills in live classes,
-            make a real project, and earn a{" "}
-            <strong className="font-semibold text-[#0D0C1D]">verifiable certificate issued via Certifier</strong>,
-            with a <strong className="font-semibold text-[#0D0C1D]">Personalised Tutor</strong> supporting them at
-            their own pace.
+            Certcia is a skill-based academy. Learners build real AI, coding and data skills in live
+            classes, make a real project, and earn a{" "}
+            <strong className="font-semibold text-[#0D0C1D]">
+              verifiable certificate issued via Certifier
+            </strong>
+            , with a <strong className="font-semibold text-[#0D0C1D]">Personalised Tutor</strong>{" "}
+            supporting them at their own pace.
           </p>
 
-          <p className="mt-6 text-[11px] font-bold uppercase tracking-[0.14em] text-[#5A5872]">6 age groups</p>
+          <p className="mt-6 text-[11px] font-bold uppercase tracking-[0.14em] text-[#5A5872]">
+            6 age groups
+          </p>
           <div className="mt-2 flex flex-wrap gap-2">
             {AGE_GROUPS.map((g) => (
-              <span key={g.label} className={cn("rounded-full px-3.5 py-1.5 text-xs font-bold", g.cls)}>
+              <span
+                key={g.label}
+                className={cn("rounded-full px-3.5 py-1.5 text-xs font-bold", g.cls)}
+              >
                 {g.label}
               </span>
             ))}

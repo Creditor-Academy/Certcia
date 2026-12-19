@@ -1,11 +1,12 @@
 import { Check, Star } from "lucide-react";
 import type { ReactNode } from "react";
-import pictureAlgorithm from "@/assets/certily/make-picture-algorithm.png";
-import kidsTablets from "@/assets/certily/step-1-choose.png";
-import kidsFloor from "@/assets/certily/hero-kids-floor.png";
-import certificatePhoto from "@/assets/certily/step-3-certificate.png";
-import familyLaptop from "@/assets/certily/hero-main.png";
-import certifierLogo from "@/assets/certily/certifier-logo.png";
+import pictureAlgorithm from "@/assets/certily/make-picture-algorithm.webp";
+import kidsTablets from "@/assets/certily/step-1-choose.webp";
+import kidsFloor from "@/assets/certily/hero-kids-floor.webp";
+import dataStory from "@/assets/certily/make-data-story.webp";
+import certificatePhoto from "@/assets/certily/step-3-certificate.webp";
+import familyLaptop from "@/assets/certily/hero-main.webp";
+import certifierLogo from "@/assets/certily/certifier-logo.webp";
 
 // Drop-in photos: add pre-showcase and pre-outcome (.png, .webp or .jpg) to src/assets/certily/
 // and they replace the stand-ins automatically.
@@ -22,23 +23,65 @@ const PEACH = "#FFF1EB";
 
 const ORDER: Record<
   string,
-  { title: string; intro: string; steps: { step: string; title: string; body: string; image: string; bg: string; badge?: boolean }[] }
+  {
+    title: string;
+    intro: string;
+    steps: {
+      step: string;
+      title: string;
+      body: string;
+      image: string;
+      bg: string;
+      badge?: boolean;
+    }[];
+  }
 > = {
   "pre-elementary": {
     title: "P1 → choose P2/P3 → choose P4/P5",
     intro: "Buy one or several; the full pathway is optional.",
     steps: [
-      { step: "Step 1", title: "P1", body: "Start here: Playful Algorithms and Patterns", image: pictureAlgorithm, bg: "#FFFFFF" },
-      { step: "Step 2", title: "P2 or P3", body: "Choose: Creative Coding with Blocks · Digital Safety and Smart Devices", image: kidsTablets, bg: PEACH },
-      { step: "Step 3", title: "P4 or P5", body: "Choose: Early Robotics and Logic · AI Around Us: People, Pictures and Voices", image: kidsFloor, bg: "#FFFFFF" },
-      { step: "Step 4", title: "Showcase", body: "Category completion and badge (full pathway)", image: dropIn("pre-showcase") ?? certificatePhoto, bg: "linear-gradient(135deg,#FFF1EB,#FFE3EE)", badge: true },
+      {
+        step: "Step 1",
+        title: "P1",
+        body: "Start here: Playful Algorithms and Patterns",
+        image: pictureAlgorithm,
+        bg: "#FFFFFF",
+      },
+      {
+        step: "Step 2",
+        title: "P2 or P3",
+        body: "Choose: Creative Coding with Blocks · Digital Safety and Smart Devices",
+        image: kidsTablets,
+        bg: PEACH,
+      },
+      {
+        step: "Step 3",
+        title: "P4 or P5",
+        body: "Choose: Early Robotics and Logic · AI Around Us: People, Pictures and Voices",
+        image: kidsFloor,
+        bg: "#FFFFFF",
+      },
+      {
+        step: "Step 4",
+        title: "Showcase",
+        body: "Category completion and badge (full pathway)",
+        image: dropIn("pre-showcase") ?? certificatePhoto,
+        bg: "linear-gradient(135deg,#FFF1EB,#FFE3EE)",
+        badge: true,
+      },
     ],
   },
 };
 
 const OUTCOME: Record<
   string,
-  { kicker: string; title: string; intro: string; items: { code: string; text: string }[]; image: string }
+  {
+    kicker: string;
+    title: string;
+    intro: string;
+    items: { code: string; text: string }[];
+    image: string;
+  }
 > = {
   "pre-elementary": {
     kicker: "Portfolio outcome",
@@ -55,13 +98,70 @@ const OUTCOME: Record<
   },
 };
 
+const MIDDLE_SCHOOL_ORDER = {
+  title: "M1 → choose M2/M3 → choose M4/M5",
+  intro: "Buy one or several; the full pathway is optional.",
+  steps: [
+    {
+      step: "Step 1",
+      title: "M1",
+      body: "Start with Python Foundations and Computational Thinking",
+      image: kidsTablets,
+      bg: "#FFFFFF",
+    },
+    {
+      step: "Step 2",
+      title: "M2 or M3",
+      body: "Choose Data Literacy and Visualisation · How AI Works",
+      image: dataStory,
+      bg: PEACH,
+    },
+    {
+      step: "Step 3",
+      title: "M4 or M5",
+      body: "Choose Prototyping · Cyber Safety and Responsible Technology",
+      image: kidsFloor,
+      bg: "#FFFFFF",
+    },
+    {
+      step: "Step 4",
+      title: "Showcase",
+      body: "Category completion and badge (full pathway)",
+      image: certificatePhoto,
+      bg: "linear-gradient(135deg,#DDF7F3,#E8F8F5)",
+      badge: true,
+    },
+  ],
+};
+ORDER.middle = MIDDLE_SCHOOL_ORDER;
+ORDER.middleschool = MIDDLE_SCHOOL_ORDER;
+
+const MIDDLE_SCHOOL_OUTCOME = {
+  kicker: "Portfolio outcome",
+  title: "What your learner finishes with",
+  intro:
+    "Python scripts, data stories, AI experiments, working prototypes and a responsible-technology campaign.",
+  items: [
+    { code: "M1", text: "Readable Python, data structures, tests and algorithm explanation" },
+    { code: "M2", text: "Clean dataset, chart, data dictionary and limitations" },
+    { code: "M3", text: "Low-code model experiment, error analysis and concept map" },
+    { code: "M4", text: "Prototype, system diagram, feedback and test report" },
+    { code: "M5", text: "Threat model, safety checklist and response exercise" },
+  ],
+  image: familyLaptop,
+};
+OUTCOME.middle = MIDDLE_SCHOOL_OUTCOME;
+OUTCOME.middleschool = MIDDLE_SCHOOL_OUTCOME;
+
 export function AgeOrderSection({ slug }: { slug: string }) {
   const d = ORDER[slug];
   if (!d) return null;
   return (
     <section className="bg-white py-14 sm:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#C2410C]">Recommended order</p>
+        <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#C2410C]">
+          Recommended order
+        </p>
         <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-[#0D0C1D] sm:text-4xl">
           {d.title}
         </h2>
@@ -92,7 +192,9 @@ export function AgeOrderSection({ slug }: { slug: string }) {
                   <span
                     aria-hidden
                     className="absolute -bottom-1 right-3 flex h-12 w-12 items-center justify-center rounded-full p-[3px]"
-                    style={{ background: "conic-gradient(#FF6B4A,#FDB92F,#14B8A6,#2F6BFF,#8B5CF6,#FF6B4A)" }}
+                    style={{
+                      background: "conic-gradient(#FF6B4A,#FDB92F,#14B8A6,#2F6BFF,#8B5CF6,#FF6B4A)",
+                    }}
                   >
                     <span className="flex h-full w-full flex-col items-center justify-center rounded-full bg-[#1A1145] text-white">
                       <Star className="h-3 w-3 fill-[#FDB92F] text-[#FDB92F]" />
@@ -102,8 +204,12 @@ export function AgeOrderSection({ slug }: { slug: string }) {
                 )}
               </div>
               <div className="p-4">
-                <p className="text-[9px] font-bold uppercase tracking-[0.14em] text-[#8E8BB0]">{s.step}</p>
-                <p className="mt-1.5 font-display text-[16px] font-extrabold text-[#0D0C1D]">{s.title}</p>
+                <p className="text-[9px] font-bold uppercase tracking-[0.14em] text-[#8E8BB0]">
+                  {s.step}
+                </p>
+                <p className="mt-1.5 font-display text-[16px] font-extrabold text-[#0D0C1D]">
+                  {s.title}
+                </p>
                 <p className="mt-1.5 text-[11.5px] leading-relaxed text-[#5A5872]">{s.body}</p>
               </div>
             </div>
@@ -129,11 +235,15 @@ export function AgeOutcomeSection({ slug }: { slug: string }) {
           style={{ aspectRatio: "1.12 / 1" }}
         />
         <div>
-          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#C2410C]">{d.kicker}</p>
+          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#C2410C]">
+            {d.kicker}
+          </p>
           <h2 className="mt-3 max-w-md font-display text-3xl font-extrabold leading-tight tracking-tight text-[#0D0C1D] sm:text-4xl">
             {d.title}
           </h2>
-          <p className="mt-4 max-w-lg text-sm leading-relaxed text-[#5A5872] sm:text-base">{d.intro}</p>
+          <p className="mt-4 max-w-lg text-sm leading-relaxed text-[#5A5872] sm:text-base">
+            {d.intro}
+          </p>
 
           <ul className="mt-5 space-y-2.5">
             {d.items.map((it): ReactNode => (

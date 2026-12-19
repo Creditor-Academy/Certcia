@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import type { ReactNode } from "react";
 import { ArrowRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { AGE_CARDS, AGE_GROUPS } from "@/lib/certily";
@@ -8,17 +9,22 @@ export function AgeGroupsSection() {
   return (
     <section className="bg-white pb-20 pt-14 sm:pt-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#5B4CF5]">Who is learning?</p>
+        <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#5B4CF5]">
+          Who is learning?
+        </p>
         <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-[#0D0C1D] sm:text-4xl">
           Choose an age group to see their skills
         </h2>
         <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#5A5872] sm:text-base">
-          Six age groups, five skill certifications each. Every group has its own colour, so it is easy to find
-          your way.
+          Six age groups, five skill certifications each. Every group has its own colour, so it is
+          easy to find your way.
         </p>
         <div className="mt-5 flex flex-wrap gap-2">
           {AGE_GROUPS.map((g) => (
-            <span key={g.label} className={cn("rounded-full px-3.5 py-1.5 text-xs font-bold", g.cls)}>
+            <span
+              key={g.label}
+              className={cn("rounded-full px-3.5 py-1.5 text-xs font-bold", g.cls)}
+            >
               {g.label}
             </span>
           ))}
@@ -26,13 +32,7 @@ export function AgeGroupsSection() {
 
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {AGE_CARDS.map((card) => (
-            <Link
-              key={card.id}
-              to="/learning"
-              search={{ stage: card.id }}
-              hash="courses-section"
-              className="group flex flex-col overflow-hidden rounded-2xl border border-[#E4E2F0] bg-white shadow-[0_10px_30px_-18px_rgba(15,21,51,0.25)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_44px_-18px_rgba(15,21,51,0.32)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5B4CF5]"
-            >
+            <AgeCardLink key={card.id} card={card}>
               <div className="relative aspect-[16/9] overflow-hidden">
                 <img
                   src={getPathwayThumbnail(card.id)}
@@ -72,10 +72,39 @@ export function AgeGroupsSection() {
                   <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-1" />
                 </span>
               </div>
-            </Link>
+            </AgeCardLink>
           ))}
         </div>
       </div>
     </section>
+  );
+}
+
+function AgeCardLink({
+  card,
+  children,
+}: {
+  card: (typeof AGE_CARDS)[number];
+  children: ReactNode;
+}) {
+  const className =
+    "group flex flex-col overflow-hidden rounded-2xl border border-[#E4E2F0] bg-white shadow-[0_10px_30px_-18px_rgba(15,21,51,0.25)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_44px_-18px_rgba(15,21,51,0.32)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5B4CF5]";
+
+  if (card.id === "pre-elementary" || card.id === "elementary" || card.id === "middle") {
+    return (
+      <Link
+        to="/ai-courses/$age"
+        params={{ age: card.id === "middle" ? "middleschool" : card.id }}
+        className={className}
+      >
+        {children}
+      </Link>
+    );
+  }
+
+  return (
+    <Link to="/learning" search={{ stage: card.id }} hash="courses-section" className={className}>
+      {children}
+    </Link>
   );
 }

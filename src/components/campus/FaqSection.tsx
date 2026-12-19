@@ -2,7 +2,7 @@ import { useState } from "react";
 import type { ReactNode } from "react";
 import { Minus, Plus } from "lucide-react";
 
-// Optional mascot: shows once src/assets/certily/tutor-robot.png (or .webp) exists.
+// Optional mascot: shows once src/assets/certily/tutor-robot.webp exists.
 const robotFiles = import.meta.glob("@/assets/certily/tutor-robot.{png,webp}", {
   eager: true,
   import: "default",

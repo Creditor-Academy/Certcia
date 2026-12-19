@@ -1,6 +1,6 @@
-import livePhoto from "@/assets/certily/step-2-learn-live.png";
-import projectPhoto from "@/assets/certily/make-capstone-defence.png";
-import fallbackSelfPaced from "@/assets/certily/hero-main.png";
+import livePhoto from "@/assets/certily/step-2-learn-live.webp";
+import projectPhoto from "@/assets/certily/make-capstone-defence.webp";
+import fallbackSelfPaced from "@/assets/certily/hero-main.webp";
 
 // Drop-in photo: add hours-self-paced.png (or .webp / .jpg) to src/assets/certily/
 // and it replaces the stand-in automatically.
@@ -87,13 +87,23 @@ export function HoursSection({
             style={{ width: "70%", background: "linear-gradient(90deg,#5B4CF5,#8B5CF6)" }}
           >
             <span className="text-sm font-bold">70%</span>
-            <span className="hidden text-[11px] font-medium text-white/90 sm:inline">Facilitator-led · 14 h</span>
+            <span className="hidden text-[11px] font-medium text-white/90 sm:inline">
+              Facilitator-led · 14 h
+            </span>
           </div>
-          <div className="flex items-center gap-2 bg-[#14B8A6] px-3 text-white" style={{ width: "20%" }}>
+          <div
+            className="flex items-center gap-2 bg-[#14B8A6] px-3 text-white"
+            style={{ width: "20%" }}
+          >
             <span className="text-sm font-bold">20%</span>
-            <span className="hidden text-[11px] font-medium text-white/90 md:inline">Self-paced · 4 h</span>
+            <span className="hidden text-[11px] font-medium text-white/90 md:inline">
+              Self-paced · 4 h
+            </span>
           </div>
-          <div className="flex items-center bg-[#FDB92F] px-3 text-[#3B2A00]" style={{ width: "10%" }}>
+          <div
+            className="flex items-center bg-[#FDB92F] px-3 text-[#3B2A00]"
+            style={{ width: "10%" }}
+          >
             <span className="text-sm font-bold">10%</span>
           </div>
         </div>
@@ -117,9 +127,11 @@ export function HoursSection({
               !
             </span>
             <p className="text-xs leading-relaxed text-[#6B5300]">
-              <strong className="font-bold text-[#3B2A00]">Coverage mapping, not a formal equivalency claim.</strong>{" "}
-              This is a common-core coverage matrix. Local board examinations remain outside the Certcia certificate
-              unless separately approved.
+              <strong className="font-bold text-[#3B2A00]">
+                Coverage mapping, not a formal equivalency claim.
+              </strong>{" "}
+              This is a common-core coverage matrix. Local board examinations remain outside the
+              Certcia certificate unless separately approved.
             </p>
           </div>
         )}

@@ -1,15 +1,33 @@
 import { Link } from "@tanstack/react-router";
-import logoImg from "@/assets/certily/logo.png";
-import certifierLogo from "@/assets/certily/certifier-logo.png";
+import logoImg from "@/assets/certily/logo.webp";
+import certifierLogo from "@/assets/certily/certifier-logo.webp";
 
-// Age-group links open the learning page on that stage (same as the home page cards).
+// Age-group links open implemented age pages or the learning page for later stages.
 const AGE_LINKS = [
-  { text: "Pre-elementary", stage: "pre-elementary", dot: "#FF6B4A" },
-  { text: "Elementary", stage: "elementary", dot: "#FDB92F" },
-  { text: "Middle School", stage: "middle", dot: "#14B8A6" },
-  { text: "High School", stage: "high", dot: "#2F6BFF" },
-  { text: "College & Universities", stage: "college", dot: "#8B5CF6" },
-  { text: "Professionals", stage: "professional", dot: "#34D399" },
+  {
+    text: "Pre-elementary",
+    stage: "pre-elementary",
+    dot: "#FF6B4A",
+    to: "/ai-courses/$age",
+    params: { age: "pre-elementary" },
+  },
+  {
+    text: "Elementary",
+    stage: "elementary",
+    dot: "#FDB92F",
+    to: "/ai-courses/$age",
+    params: { age: "elementary" },
+  },
+  {
+    text: "Middle School",
+    stage: "middle",
+    dot: "#14B8A6",
+    to: "/ai-courses/$age",
+    params: { age: "middleschool" },
+  },
+  { text: "High School", stage: "high", dot: "#2F6BFF", to: undefined },
+  { text: "College & Universities", stage: "college", dot: "#8B5CF6", to: undefined },
+  { text: "Professionals", stage: "professional", dot: "#34D399", to: undefined },
 ];
 
 // Temporary targets map to existing pages. Change "to" when the new routes exist.
@@ -63,8 +81,8 @@ export function Footer() {
               <span className="font-display text-[22px] font-extrabold">Certcia</span>
             </Link>
             <p className="mt-4 max-w-xs text-[13px] leading-relaxed text-white/70">
-              A skill-based AI and coding academy for every age. Live classes, real projects, certificates issued via
-              Certifier and a Personalised Tutor.
+              A skill-based AI and coding academy for every age. Live classes, real projects,
+              certificates issued via Certifier and a Personalised Tutor.
             </p>
             <div className="mt-5 inline-flex items-center gap-3 rounded-lg border border-white/10 bg-white/5 px-3 py-2">
               <span className="text-[8px] font-semibold uppercase leading-tight tracking-[0.12em] text-white/80">
@@ -73,14 +91,6 @@ export function Footer() {
                 issued via
               </span>
               <img src={certifierLogo} alt="Certifier" className="h-3.5 w-auto" />
-            </div>
-            <div className="mt-3">
-              <span
-                className="inline-block rounded-md px-2 py-1 text-[10px] font-bold"
-                style={{ backgroundColor: "#FFF3C4", border: "1px dashed #E2B93B", color: "#7A5A00" }}
-              >
-                PLACEHOLDER: email · phone · address
-              </span>
             </div>
           </div>
 
@@ -91,9 +101,10 @@ export function Footer() {
               {AGE_LINKS.map((a) => (
                 <li key={a.text}>
                   <Link
-                    to="/learning"
-                    search={{ stage: a.stage }}
-                    hash="courses-section"
+                    to={a.to ?? "/learning"}
+                    params={a.params}
+                    search={a.to ? undefined : { stage: a.stage }}
+                    hash={a.to ? undefined : "courses-section"}
                     className={`${LINK_CLASS} inline-flex items-center gap-2.5`}
                   >
                     <span
