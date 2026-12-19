@@ -487,6 +487,115 @@ const MIDDLE_SCHOOL_CERTS: AgeCerts = {
 AGE_CERTS.middle = MIDDLE_SCHOOL_CERTS;
 AGE_CERTS.middleschool = MIDDLE_SCHOOL_CERTS;
 
+// Detailed High School curriculum cards used by the reusable certification section.
+const HIGH_SCHOOL_CERTS: AgeCerts = {
+  eyebrow: "High School",
+  stage: "high",
+  title: "All five High School certifications, in full",
+  intro:
+    "Purpose, modules, skills, assessment evidence and prerequisites for each one. Every certification can be bought on its own and ends with its own certificate, issued via Certifier.",
+  hours: "20 h · 6 weeks",
+  time: "20 h: 14 live · 4 self-paced · 2 project",
+  toPass: "Rubric ≥ 70% + responsible-use check",
+  accent: "#2F6BFF",
+  ink: "#1D4ED8",
+  tint: "#E3ECFF",
+  line: "#C7D7FF",
+  badgeText: "#FFFFFF",
+  pathwayBg: "#EEF3FF",
+  items: [
+    {
+      code: "H1",
+      title: "Applied Python, Algorithms and Software Engineering",
+      purpose:
+        "Engineer production-grade Python software, architect robust object-oriented systems and master algorithmic problem solving.",
+      modules: [
+        "Modular and object-oriented design",
+        "Data structures and algorithms",
+        "Testing, version control and documentation",
+        "Team software project",
+      ],
+      skills: ["Python", "Algorithms", "Testing", "Software design"],
+      evidence: "Repository, requirements, test suite and review record.",
+      forWho: "Grades 9–12",
+      prerequisites: "M1 or equivalent",
+    },
+    {
+      code: "H2",
+      title: "Machine Learning Foundations and Evaluation",
+      purpose:
+        "Master the core mathematics and statistics of machine learning, then rigorously evaluate models with real-world metrics.",
+      modules: [
+        "Features, labels, train/test",
+        "Regression, classification and baselines",
+        "Metrics, overfitting and error analysis",
+        "Applied model and model card",
+      ],
+      skills: ["Machine learning", "Statistics", "Evaluation", "Model cards"],
+      evidence: "Notebook, evaluation report, model card and defence.",
+      forWho: "Grades 9–12",
+      prerequisites: "H1 plus algebra/statistics",
+    },
+    {
+      code: "H3",
+      title: "Generative AI, Language and Media Literacy",
+      purpose:
+        "Investigate generative models and synthetic media, then build ethical tools that ground outputs and involve human review.",
+      modules: [
+        "Language models, prompting and context",
+        "Retrieval, citations and grounding",
+        "Multimodal media, copyright and deepfakes",
+        "Human-in-the-loop product",
+      ],
+      skills: ["Generative AI", "Prompting", "Media literacy", "AI ethics"],
+      evidence: "Prompt matrix, source-grounded artefact and risk register.",
+      forWho: "Grades 9–12",
+      prerequisites: "H1 recommended",
+    },
+    {
+      code: "H4",
+      title: "Data Science for Social and Scientific Problems",
+      purpose:
+        "Turn raw global datasets into defensible findings through reproducible analysis, statistics and data storytelling.",
+      modules: [
+        "Question and data acquisition",
+        "Cleaning and exploration",
+        "Statistics and visual storytelling",
+        "Reproducible report and presentation",
+      ],
+      skills: ["Data science", "Statistics", "Visualisation", "Reproducibility"],
+      evidence: "Notebook, reproducibility checklist, report and dashboard.",
+      forWho: "Grades 9–12",
+      prerequisites: "H1; introductory statistics",
+    },
+    {
+      code: "H5",
+      title: "AI Product Design, Robotics and Capstone",
+      purpose:
+        "Turn AI capabilities into a real-world autonomous or interactive product, then defend the work in a portfolio capstone.",
+      modules: [
+        "Problem discovery and requirements",
+        "Architecture and prototype",
+        "Build, test, safety and accessibility",
+        "Capstone defence and portfolio",
+      ],
+      skills: ["Product design", "Robotics", "Systems", "Capstone defence"],
+      evidence: "Capstone, architecture, impact assessment, user test and defence.",
+      forWho: "Grades 9–12",
+      prerequisites: "Two High School certifications",
+    },
+  ],
+  pathway: {
+    eyebrow: "Full pathway",
+    title: "All five High School certifications",
+    body: "100 hours, five certificates (each issued via Certifier) and a category completion badge.",
+    button: "See the pathway",
+  },
+};
+
+AGE_CERTS.high = HIGH_SCHOOL_CERTS;
+AGE_CERTS.highschool = HIGH_SCHOOL_CERTS;
+
 
 export type AgeExtras = {
   hoursTitle: string;
