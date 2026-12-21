@@ -183,6 +183,22 @@ AGE_PAGES.college = COLLEGE_UNIVERSITY_PAGE;
 // Keep the requested /ai-courses/collegeuniversity URL and the existing college slug in sync.
 AGE_PAGES.collegeuniversity = COLLEGE_UNIVERSITY_PAGE;
 
+// Professional page content used by the dynamic /ai-courses/$age route.
+const PROFESSIONAL_PAGE: AgePage = {
+  label: "Professional",
+  range: "Adults, leaders & educators",
+  title: "Practical AI certifications for working professionals",
+  body:
+    "Professional certifications turn AI literacy into practical workplace capability. Five specialist courses cover executive AI decisions, prompt productivity, no-code automation, AI product and risk management, and educator or trainer delivery. The recommended route is P6, P7 and one of P8 or P9; P10 is optional for trainers and educators.",
+  chips: ["Adults & educators", "5 certifications", "20 hours each", "6 weeks each", "60-hour recommended route"],
+  certCard: { title: "5 specialist certifications", sub: "P6 to P10 · 20 hours each" },
+  seoTitle: "AI Certifications for Professionals | Certcia",
+  seoDescription:
+    "Practical AI certifications for leaders, professionals and educators, covering AI literacy, prompt productivity, automation, product risk and trainer skills.",
+};
+
+AGE_PAGES.professional = PROFESSIONAL_PAGE;
+
 
 export type AgeSkills = {
   title: string;
@@ -307,6 +323,43 @@ const COLLEGE_UNIVERSITY_SKILLS: AgeSkills = {
 
 AGE_SKILLS.college = COLLEGE_UNIVERSITY_SKILLS;
 AGE_SKILLS.collegeuniversity = COLLEGE_UNIVERSITY_SKILLS;
+
+const PROFESSIONAL_SKILLS: AgeSkills = {
+  title: "Five skills for professionals",
+  intro: "One skill per certification. Each tile links to the full certification below.",
+  accent: "#0F5C4A",
+  badgeText: "#FFFFFF",
+  ink: "#0F5C4A",
+  items: [
+    {
+      code: "P6",
+      title: "AI literacy for leaders",
+      body: "Make informed AI adoption decisions without programming.",
+    },
+    {
+      code: "P7",
+      title: "Prompt productivity",
+      body: "Improve quality, efficiency and accountability in everyday work.",
+    },
+    {
+      code: "P8",
+      title: "AI automation",
+      body: "Build safe no-code and low-code workflows around approved tools.",
+    },
+    {
+      code: "P9",
+      title: "AI product & risk",
+      body: "Manage AI initiatives from discovery, evaluation and launch to monitoring.",
+    },
+    {
+      code: "P10",
+      title: "AI & coding training",
+      body: "Deliver age-appropriate, inclusive and safe AI and coding learning.",
+    },
+  ],
+};
+
+AGE_SKILLS.professional = PROFESSIONAL_SKILLS;
 
 
 export type AgeCert = {
@@ -759,6 +812,108 @@ const COLLEGE_UNIVERSITY_CERTS: AgeCerts = {
 AGE_CERTS.college = COLLEGE_UNIVERSITY_CERTS;
 AGE_CERTS.collegeuniversity = COLLEGE_UNIVERSITY_CERTS;
 
+const PROFESSIONAL_CERTS: AgeCerts = {
+  eyebrow: "Professional",
+  stage: "professional",
+  title: "All five Professional certifications, in full",
+  intro:
+    "Purpose, modules, skills, assessment evidence and prerequisites for each certification. Every course can be completed on its own and ends with its own certificate, issued via Certifier.",
+  hours: "20 h · 6 weeks",
+  time: "20 h: 14 live · 4 self-paced · 2 project",
+  toPass: "Rubric ≥ 70% + responsible-use check",
+  accent: "#0F5C4A",
+  ink: "#0F5C4A",
+  tint: "#DDEFE9",
+  line: "#B9DDD3",
+  badgeText: "#FFFFFF",
+  pathwayBg: "#EAF5F1",
+  items: [
+    {
+      code: "P6",
+      title: "AI Literacy for Business Leaders",
+      purpose: "Enable sound AI adoption decisions without programming.",
+      modules: [
+        "AI concepts and use cases",
+        "Data, process and vendor readiness",
+        "Risk, privacy and governance",
+        "Use-case prioritisation and roadmap",
+      ],
+      skills: ["AI literacy", "Digital transformation", "Decision-making"],
+      evidence: "Use-case canvas, vendor checklist, risk register and roadmap.",
+      forWho: "Owners, executives, managers and educators",
+      prerequisites: "None",
+    },
+    {
+      code: "P7",
+      title: "Prompt Design, AI Productivity and Review",
+      purpose: "Improve quality, efficiency and accountability.",
+      modules: [
+        "Task decomposition and prompt patterns",
+        "Context, examples and structured output",
+        "Verification, privacy and disclosure",
+        "Workflow redesign and measurement",
+      ],
+      skills: ["Prompt design", "AI productivity", "Media literacy", "Integrity"],
+      evidence: "Prompt library, review protocol and before/after workflow.",
+      forWho: "AI-enabled professionals",
+      prerequisites: "Basic digital literacy",
+    },
+    {
+      code: "P8",
+      title: "No-Code/Low-Code AI Automation",
+      purpose: "Build safe automations around approved tools.",
+      modules: [
+        "Process mapping and tool selection",
+        "Data flows, APIs and permissions",
+        "Exceptions, testing and human approval",
+        "Deployable workflow and SOP",
+      ],
+      skills: ["Automation", "Systems thinking", "Data governance", "Operations"],
+      evidence: "Workflow, data-flow diagram, test matrix and SOP.",
+      forWho: "Operations, marketing, HR, education and service teams",
+      prerequisites: "P6 or equivalent",
+    },
+    {
+      code: "P9",
+      title: "AI Product, Data and Risk Management",
+      purpose: "Manage AI initiatives from discovery to launch.",
+      modules: [
+        "Stakeholder discovery and requirements",
+        "Data and model requirements",
+        "Evaluation, safety and monitoring",
+        "Launch plan and review",
+      ],
+      skills: ["Product management", "AI governance", "Data", "Risk"],
+      evidence: "PRD, evaluation plan, risk register and operations plan.",
+      forWho: "Product managers, analysts and founders",
+      prerequisites: "Professional experience",
+    },
+    {
+      code: "P10",
+      title: "Educator and Trainer Certificate in AI and Coding",
+      purpose: "Deliver age-appropriate, inclusive and safe AI/coding learning.",
+      modules: [
+        "Age progression and misconceptions",
+        "Unplugged, block, Python and project pedagogy",
+        "Ethics, safeguarding and assessment",
+        "Micro-teaching and course planning",
+      ],
+      skills: ["Pedagogy", "Curriculum design", "Assessment", "Responsible AI"],
+      evidence: "Lesson plans, rubric, safeguarding checklist and board mapping.",
+      forWho: "Teachers, tutors and academy trainers",
+      prerequisites: "Teaching or facilitation experience",
+    },
+  ],
+  pathway: {
+    eyebrow: "Full pathway",
+    title: "All five Professional certifications",
+    body: "100 hours, five certificates (each issued via Certifier) and a category completion badge.",
+    button: "See the pathway",
+  },
+};
+
+AGE_CERTS.professional = PROFESSIONAL_CERTS;
+
 
 export type AgeExtras = {
   hoursTitle: string;
@@ -932,6 +1087,48 @@ const COLLEGE_UNIVERSITY_EXTRAS: AgeExtras = {
 
 AGE_EXTRAS.college = COLLEGE_UNIVERSITY_EXTRAS;
 AGE_EXTRAS.collegeuniversity = COLLEGE_UNIVERSITY_EXTRAS;
+
+const PROFESSIONAL_EXTRAS: AgeExtras = {
+  hoursTitle: "About 3¼ hours a week, plus your Personalised Tutor",
+  faqTitle: "Professional questions",
+  faqs: [
+    {
+      q: "Can I take just one Professional certification?",
+      a: "Yes. Each certification can be completed on its own, with its own outcome, artefact and certificate issued via Certifier.",
+    },
+    {
+      q: "Which certification should I start with?",
+      a: "The recommended route is P6, then P7, then P8 or P9. P10 is an optional trainer and educator certification.",
+    },
+    {
+      q: "How much time does it take each week?",
+      a: "Three 45-minute live classes a week for six weeks, plus about 40 minutes of self-paced work and a 30-minute milestone clinic in Week 3.",
+    },
+    {
+      q: "How are Professional certifications assessed?",
+      a: "A common rubric: understanding 25%, application 30%, responsible practice 20%, communication 15%, reflection 10%. The pass mark is 70% plus a responsible-use check.",
+    },
+    {
+      q: "Is there a Personalised Tutor?",
+      a: "Yes: personalised guidance and support that adapts to each learner’s pace. Format and access details:",
+      tbc: true,
+    },
+  ],
+  next: {
+    title: "Ready to apply AI at work?",
+    body:
+      "Explore the Professional certifications and choose the route that matches your role, team or training goals.",
+    primary: {
+      label: "Explore Professional certifications",
+      to: "/learning",
+      search: { stage: "professional" },
+      hash: "courses-section",
+    },
+    secondary: { label: "Talk to an advisor", to: "/contact" },
+  },
+};
+
+AGE_EXTRAS.professional = PROFESSIONAL_EXTRAS;
 
 
 // Elementary age page (/ai-courses/elementary)
