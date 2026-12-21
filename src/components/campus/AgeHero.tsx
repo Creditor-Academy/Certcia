@@ -8,6 +8,7 @@ import kidsTablets from "@/assets/certily/step-1-choose.webp";
 import pictureAlgorithm from "@/assets/certily/make-picture-algorithm.webp";
 import dataStory from "@/assets/certily/make-data-story.webp";
 import teensRobot from "@/assets/certily/hero-teens-robot.webp";
+import professionalImg from "@/assets/pathway/professional.jfif";
 
 // Drop-in photos for Elementary: add el-hero-robot and el-hero-data (.png, .webp or .jpg)
 // to src/assets/certily/ and they replace the stand-ins automatically.
@@ -93,6 +94,20 @@ const COLLEGE_UNIVERSITY_STYLE = {
 };
 STYLES.college = COLLEGE_UNIVERSITY_STYLE;
 STYLES.collegeuniversity = COLLEGE_UNIVERSITY_STYLE;
+
+const PROFESSIONAL_IMAGES = {
+  main: professionalImg,
+  topRight: dataStory,
+  bottomLeft: kidsTablets,
+};
+IMAGES.professional = PROFESSIONAL_IMAGES;
+
+const PROFESSIONAL_STYLE = {
+  icon: <Award className="h-5 w-5" />,
+  iconColor: "#0F5C4A",
+  glow: "rgba(15,92,74,0.18)",
+};
+STYLES.professional = PROFESSIONAL_STYLE;
 
 function FloatCard({
   icon,

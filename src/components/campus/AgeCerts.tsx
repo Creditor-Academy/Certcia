@@ -5,6 +5,7 @@ import { AGE_CERTS } from "@/lib/certily";
 import { PHOTOS } from "@/components/campus/AgeSkills";
 import fallbackPathway from "@/assets/certily/hero-teens-robot.webp";
 import liveClass from "@/assets/certily/step-2-learn-live.webp";
+import professionalImg from "@/assets/pathway/professional.jfif";
 
 // Drop-in photo for the pathway card: add pre-pathway (.png, .webp or .jpg) to src/assets/certily/.
 const pathwayFiles = import.meta.glob("@/assets/certily/pre-pathway.{png,webp,jpg}", {
@@ -21,6 +22,7 @@ PATHWAY_PHOTOS.high = fallbackPathway;
 PATHWAY_PHOTOS.highschool = fallbackPathway;
 PATHWAY_PHOTOS.college = fallbackPathway;
 PATHWAY_PHOTOS.collegeuniversity = fallbackPathway;
+PATHWAY_PHOTOS.professional = professionalImg;
 
 function Label({ children }: { children: ReactNode }) {
   return (
