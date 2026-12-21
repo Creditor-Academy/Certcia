@@ -116,3 +116,9 @@ PHOTOS.middleschool = middleSchoolPhotos;
 const highSchoolPhotos = [kidsTablets, dataStory, teensRobot, familyLaptop, liveClass];
 PHOTOS.high = highSchoolPhotos;
 PHOTOS.highschool = highSchoolPhotos;
+
+// College & Universities photos follow the U1–U5 skill order: foundations,
+// data engineering, deep learning, responsible AI and MLOps capstone.
+const collegeUniversityPhotos = [kidsTablets, dataStory, teensRobot, familyLaptop, liveClass];
+PHOTOS.college = collegeUniversityPhotos;
+PHOTOS.collegeuniversity = collegeUniversityPhotos;

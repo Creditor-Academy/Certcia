@@ -19,6 +19,8 @@ PATHWAY_PHOTOS.middle = fallbackPathway;
 PATHWAY_PHOTOS.middleschool = fallbackPathway;
 PATHWAY_PHOTOS.high = fallbackPathway;
 PATHWAY_PHOTOS.highschool = fallbackPathway;
+PATHWAY_PHOTOS.college = fallbackPathway;
+PATHWAY_PHOTOS.collegeuniversity = fallbackPathway;
 
 function Label({ children }: { children: ReactNode }) {
   return (

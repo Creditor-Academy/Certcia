@@ -76,6 +76,24 @@ const HIGH_SCHOOL_STYLE = {
 STYLES.high = HIGH_SCHOOL_STYLE;
 STYLES.highschool = HIGH_SCHOOL_STYLE;
 
+// College & Universities uses the reusable hero layout with data, AI and
+// learner imagery and a purple academic-style floating certification card.
+const COLLEGE_UNIVERSITY_IMAGES = {
+  main: teensRobot,
+  topRight: dataStory,
+  bottomLeft: kidsTablets,
+};
+IMAGES.college = COLLEGE_UNIVERSITY_IMAGES;
+IMAGES.collegeuniversity = COLLEGE_UNIVERSITY_IMAGES;
+
+const COLLEGE_UNIVERSITY_STYLE = {
+  icon: <Award className="h-5 w-5" />,
+  iconColor: "#6D28D9",
+  glow: "rgba(139,92,246,0.18)",
+};
+STYLES.college = COLLEGE_UNIVERSITY_STYLE;
+STYLES.collegeuniversity = COLLEGE_UNIVERSITY_STYLE;
+
 function FloatCard({
   icon,
   iconColor,

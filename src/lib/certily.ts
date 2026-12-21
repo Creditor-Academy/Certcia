@@ -165,6 +165,24 @@ AGE_PAGES.high = HIGH_SCHOOL_PAGE;
 // Keep the requested /ai-courses/highschool URL and the existing high slug in sync.
 AGE_PAGES.highschool = HIGH_SCHOOL_PAGE;
 
+// College & Universities page content used by the dynamic /ai-courses/$age route.
+const COLLEGE_UNIVERSITY_PAGE: AgePage = {
+  label: "College & Universities",
+  range: "Postsecondary",
+  title: "Stackable AI and machine learning certifications for college and university",
+  body:
+    "For postsecondary learners, Certcia bridges taught theory and real AI work. Five stackable certifications cover ML foundations, data engineering, deep learning for vision and language, and responsible AI governance, ending in a research and MLOps capstone. Each one is assessed with reproducible evidence and a viva.",
+  chips: ["Postsecondary", "5 certifications", "20 hours each", "6 weeks each", "100-hour pathway"],
+  certCard: { title: "5 stackable certifications", sub: "U1 to U5 · 20 hours each" },
+  seoTitle: "AI & Machine Learning Certifications for Students | Certcia",
+  seoDescription:
+    "Stackable AI, data engineering, deep learning, responsible AI and MLOps certifications for college and university students, assessed by viva.",
+};
+
+AGE_PAGES.college = COLLEGE_UNIVERSITY_PAGE;
+// Keep the requested /ai-courses/collegeuniversity URL and the existing college slug in sync.
+AGE_PAGES.collegeuniversity = COLLEGE_UNIVERSITY_PAGE;
+
 
 export type AgeSkills = {
   title: string;
@@ -249,6 +267,46 @@ const HIGH_SCHOOL_SKILLS: AgeSkills = {
 
 AGE_SKILLS.high = HIGH_SCHOOL_SKILLS;
 AGE_SKILLS.highschool = HIGH_SCHOOL_SKILLS;
+
+// College & Universities skills are kept separate so the dynamic age route can
+// reuse the same skill-section component without duplicating rendering logic.
+const COLLEGE_UNIVERSITY_SKILLS: AgeSkills = {
+  title: "Five skills for Postsecondary",
+  intro: "One skill per certification. Each tile links to the full certification below.",
+  accent: "#8B5CF6",
+  badgeText: "#FFFFFF",
+  ink: "#6D28D9",
+  items: [
+    {
+      code: "U1",
+      title: "ML foundations",
+      body: "Bridge to undergraduate AI study.",
+    },
+    {
+      code: "U2",
+      title: "Data engineering",
+      body: "Build data foundations for AI teams.",
+    },
+    {
+      code: "U3",
+      title: "Deep learning: vision & NLP",
+      body: "Survey modern architectures through experiments.",
+    },
+    {
+      code: "U4",
+      title: "Responsible AI & policy",
+      body: "Develop judgement to design, procure, audit or regulate AI.",
+    },
+    {
+      code: "U5",
+      title: "Research & MLOps",
+      body: "Prepare for research, graduate study and entry-level AI work.",
+    },
+  ],
+};
+
+AGE_SKILLS.college = COLLEGE_UNIVERSITY_SKILLS;
+AGE_SKILLS.collegeuniversity = COLLEGE_UNIVERSITY_SKILLS;
 
 
 export type AgeCert = {
@@ -596,6 +654,111 @@ const HIGH_SCHOOL_CERTS: AgeCerts = {
 AGE_CERTS.high = HIGH_SCHOOL_CERTS;
 AGE_CERTS.highschool = HIGH_SCHOOL_CERTS;
 
+// Detailed College & Universities curriculum cards used by the reusable
+// certification section.
+const COLLEGE_UNIVERSITY_CERTS: AgeCerts = {
+  eyebrow: "College & Universities",
+  stage: "college",
+  title: "All five College & Universities certifications, in full",
+  intro:
+    "Purpose, modules, skills, assessment evidence and prerequisites for each one. Every certification can be bought on its own and ends with its own certificate, issued via Certifier.",
+  hours: "20 h · 6 weeks",
+  time: "20 h: 14 live · 4 self-paced · 2 project",
+  toPass: "Rubric ≥ 70% + responsible-use check",
+  accent: "#8B5CF6",
+  ink: "#6D28D9",
+  tint: "#EEE7FF",
+  line: "#D8CCFF",
+  badgeText: "#FFFFFF",
+  pathwayBg: "#F4F0FF",
+  items: [
+    {
+      code: "U1",
+      title: "AI and Machine Learning Foundations",
+      purpose: "Bridge to undergraduate AI study.",
+      modules: [
+        "Problem formulation and data pipeline",
+        "Supervised and unsupervised learning",
+        "Optimisation, evaluation and generalisation",
+        "Reproducible project and report",
+      ],
+      skills: ["University AI/ML foundations", "Research practice"],
+      evidence: "Code, experiment log, technical report and viva.",
+      forWho: "Postsecondary",
+      prerequisites: "Programming and quantitative foundations",
+    },
+    {
+      code: "U2",
+      title: "Data Engineering, Analytics and Visualisation",
+      purpose: "Build data foundations for AI teams.",
+      modules: [
+        "Relational data and schemas",
+        "Ingestion, cleaning and transformation",
+        "Analytics and visualisation",
+        "Pipeline project and governance note",
+      ],
+      skills: ["Data systems", "Analytics", "Visualisation", "Governance"],
+      evidence: "Data model, pipeline, quality checks and dashboard.",
+      forWho: "Postsecondary",
+      prerequisites: "Programming and statistics",
+    },
+    {
+      code: "U3",
+      title: "Deep Learning, Computer Vision and NLP",
+      purpose: "Survey modern architectures through experiments.",
+      modules: [
+        "Neural networks",
+        "Vision and representation learning",
+        "Language and embeddings",
+        "Experiment and limitations report",
+      ],
+      skills: ["AI specialisation", "Deep learning", "Vision", "Language"],
+      evidence: "Notebook, architecture explanation and evaluation.",
+      forWho: "Postsecondary",
+      prerequisites: "U1 or equivalent",
+    },
+    {
+      code: "U4",
+      title: "Responsible AI, Governance and Policy",
+      purpose: "Develop judgement to design, procure, audit or regulate AI.",
+      modules: [
+        "Human rights, fairness and privacy",
+        "Transparency and accountability",
+        "Risk and impact assessment",
+        "Case analysis and policy",
+      ],
+      skills: ["UNESCO human-centred AI", "Ethics", "Governance", "Policy"],
+      evidence: "Impact assessment, policy memo and presentation.",
+      forWho: "Postsecondary",
+      prerequisites: "None; technical literacy helpful",
+    },
+    {
+      code: "U5",
+      title: "AI Research, MLOps and Portfolio Capstone",
+      purpose: "Prepare for research, graduate study and entry-level AI work.",
+      modules: [
+        "Research question and experiment design",
+        "Reproducibility and deployment",
+        "Monitoring, drift and documentation",
+        "Capstone defence and portfolio",
+      ],
+      skills: ["Research", "Software engineering", "MLOps", "Employability"],
+      evidence: "Research/deployment artefact, README, poster and viva.",
+      forWho: "Postsecondary",
+      prerequisites: "U1 plus technical/governance elective",
+    },
+  ],
+  pathway: {
+    eyebrow: "Full pathway",
+    title: "All five College & Universities certifications",
+    body: "100 hours, five certificates (each issued via Certifier) and a category completion badge.",
+    button: "See the pathway",
+  },
+};
+
+AGE_CERTS.college = COLLEGE_UNIVERSITY_CERTS;
+AGE_CERTS.collegeuniversity = COLLEGE_UNIVERSITY_CERTS;
+
 
 export type AgeExtras = {
   hoursTitle: string;
@@ -725,6 +888,50 @@ const HIGH_SCHOOL_EXTRAS: AgeExtras = {
 
 AGE_EXTRAS.high = HIGH_SCHOOL_EXTRAS;
 AGE_EXTRAS.highschool = HIGH_SCHOOL_EXTRAS;
+
+// Supporting information for the College & Universities age page.
+const COLLEGE_UNIVERSITY_EXTRAS: AgeExtras = {
+  hoursTitle: "About 3¼ hours a week, plus your Personalised Tutor",
+  faqTitle: "College & Universities questions",
+  faqs: [
+    {
+      q: "Can we take just one College & Universities certification?",
+      a: "Yes. Each one can be completed on its own, with its own outcome, artefact and certificate issued via Certifier.",
+    },
+    {
+      q: "Which certification should we start with?",
+      a: "The recommended order is U1 → U2/U3/U4 → U5. Prerequisites are listed on every certification card above.",
+    },
+    {
+      q: "How much time does it take each week?",
+      a: "Three 45-minute live classes a week for six weeks, plus about 40 minutes of self-paced work and a 30-minute milestone clinic in Week 3.",
+    },
+    {
+      q: "How is it assessed?",
+      a: "A common rubric: understanding 25%, application 30%, responsible practice 20%, communication 15%, reflection 10%. The pass mark is 70% plus a responsible-use check.",
+    },
+    {
+      q: "Is there a Personalised Tutor?",
+      a: "Yes: personalised guidance and support that adapts to each learner’s pace. Format and access details:",
+      tbc: true,
+    },
+  ],
+  next: {
+    title: "Ready for Professional next?",
+    body:
+      "When a learner outgrows College & Universities, the Professional certifications are the next step up.",
+    primary: {
+      label: "Explore Professional",
+      to: "/learning",
+      search: { stage: "professional" },
+      hash: "courses-section",
+    },
+    secondary: { label: "Talk to an advisor", to: "/contact" },
+  },
+};
+
+AGE_EXTRAS.college = COLLEGE_UNIVERSITY_EXTRAS;
+AGE_EXTRAS.collegeuniversity = COLLEGE_UNIVERSITY_EXTRAS;
 
 
 // Elementary age page (/ai-courses/elementary)
