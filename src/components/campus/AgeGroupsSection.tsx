@@ -94,13 +94,21 @@ function AgeCardLink({
     card.id === "pre-elementary" ||
     card.id === "elementary" ||
     card.id === "middle" ||
-    card.id === "high"
+    card.id === "high" ||
+    card.id === "college"
   ) {
     return (
       <Link
         to="/ai-courses/$age"
         params={{
-          age: card.id === "middle" ? "middleschool" : card.id === "high" ? "highschool" : card.id,
+          age:
+            card.id === "middle"
+              ? "middleschool"
+              : card.id === "high"
+                ? "highschool"
+                : card.id === "college"
+                  ? "collegeuniversity"
+                  : card.id,
         }}
         className={className}
       >

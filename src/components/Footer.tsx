@@ -32,7 +32,13 @@ const AGE_LINKS = [
     to: "/ai-courses/$age",
     params: { age: "highschool" },
   },
-  { text: "College & Universities", stage: "college", dot: "#8B5CF6", to: undefined },
+  {
+    text: "College & Universities",
+    stage: "college",
+    dot: "#8B5CF6",
+    to: "/ai-courses/$age",
+    params: { age: "collegeuniversity" },
+  },
   { text: "Professionals", stage: "professional", dot: "#34D399", to: undefined },
 ];
 
