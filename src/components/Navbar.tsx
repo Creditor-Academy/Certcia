@@ -15,7 +15,7 @@ const AGE_GROUPS: { label: string; dot: string; to: any }[] = [
     dot: "bg-[#8B5CF6]",
     to: "/ai-courses/collegeuniversity",
   },
-  { label: "Professional", dot: "bg-[#0F5C4A]", to: "/learning" },
+  { label: "Professional", dot: "bg-[#0F5C4A]", to: "/ai-courses/professional" },
 ];
 
 // Temporary mapping to existing routes. Change when the new pages exist.

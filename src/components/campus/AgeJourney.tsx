@@ -7,6 +7,7 @@ import dataStory from "@/assets/certily/make-data-story.webp";
 import certificatePhoto from "@/assets/certily/step-3-certificate.webp";
 import familyLaptop from "@/assets/certily/hero-main.webp";
 import certifierLogo from "@/assets/certily/certifier-logo.webp";
+import professionalImg from "@/assets/pathway/professional.jfif";
 
 // Drop-in photos: add pre-showcase and pre-outcome (.png, .webp or .jpg) to src/assets/certily/
 // and they replace the stand-ins automatically.
@@ -267,6 +268,59 @@ const COLLEGE_UNIVERSITY_OUTCOME = {
 };
 OUTCOME.college = COLLEGE_UNIVERSITY_OUTCOME;
 OUTCOME.collegeuniversity = COLLEGE_UNIVERSITY_OUTCOME;
+
+const PROFESSIONAL_ORDER = {
+  title: "P6 → P7 → P8/P9 → optional P10",
+  intro: "The recommended route is three certifications; P10 is an additional trainer option.",
+  steps: [
+    {
+      step: "Step 1",
+      title: "P6",
+      body: "AI Literacy for Business Leaders",
+      image: professionalImg,
+      bg: "#FFFFFF",
+    },
+    {
+      step: "Step 2",
+      title: "P7",
+      body: "Prompt Design, AI Productivity and Review",
+      image: dataStory,
+      bg: PEACH,
+    },
+    {
+      step: "Step 3",
+      title: "P8 or P9",
+      body: "Choose No-Code AI Automation or AI Product, Data and Risk Management",
+      image: kidsTablets,
+      bg: "#FFFFFF",
+    },
+    {
+      step: "Optional",
+      title: "P10",
+      body: "Educator and Trainer Certificate in AI and Coding",
+      image: certificatePhoto,
+      bg: "linear-gradient(135deg,#EAF5F1,#DDEFE9)",
+      badge: true,
+    },
+  ],
+};
+ORDER.professional = PROFESSIONAL_ORDER;
+
+const PROFESSIONAL_OUTCOME = {
+  kicker: "Professional outcome",
+  title: "What you finish with",
+  intro:
+    "A practical portfolio of workplace artefacts, operating guidance and responsible AI decisions.",
+  items: [
+    { code: "P6", text: "Use-case canvas, vendor checklist, risk register and roadmap" },
+    { code: "P7", text: "Prompt library, review protocol and before/after workflow" },
+    { code: "P8", text: "Workflow, data-flow diagram, test matrix and SOP" },
+    { code: "P9", text: "PRD, evaluation plan, risk register and operations plan" },
+    { code: "P10", text: "Lesson plans, rubric, safeguarding checklist and board mapping" },
+  ],
+  image: professionalImg,
+};
+OUTCOME.professional = PROFESSIONAL_OUTCOME;
 
 export function AgeOrderSection({ slug }: { slug: string }) {
   const d = ORDER[slug];

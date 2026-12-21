@@ -39,7 +39,13 @@ const AGE_LINKS = [
     to: "/ai-courses/$age",
     params: { age: "collegeuniversity" },
   },
-  { text: "Professionals", stage: "professional", dot: "#34D399", to: undefined },
+  {
+    text: "Professionals",
+    stage: "professional",
+    dot: "#34D399",
+    to: "/ai-courses/$age",
+    params: { age: "professional" },
+  },
 ];
 
 // Temporary targets map to existing pages. Change "to" when the new routes exist.

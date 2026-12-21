@@ -6,6 +6,7 @@ import kidsFloor from "@/assets/certily/hero-kids-floor.webp";
 import liveClass from "@/assets/certily/step-2-learn-live.webp";
 import dataStory from "@/assets/certily/make-data-story.webp";
 import teensRobot from "@/assets/certily/hero-teens-robot.webp";
+import professionalImg from "@/assets/pathway/professional.jfif";
 
 // Drop-in photos: add pre-p2-block-coding, pre-p3-digital-safety and pre-p5-ai-awareness
 // (.png, .webp or .jpg) to src/assets/certily/ and they replace the stand-ins automatically.
@@ -122,3 +123,6 @@ PHOTOS.highschool = highSchoolPhotos;
 const collegeUniversityPhotos = [kidsTablets, dataStory, teensRobot, familyLaptop, liveClass];
 PHOTOS.college = collegeUniversityPhotos;
 PHOTOS.collegeuniversity = collegeUniversityPhotos;
+
+const professionalPhotos = [professionalImg, dataStory, teensRobot, familyLaptop, liveClass];
+PHOTOS.professional = professionalPhotos;

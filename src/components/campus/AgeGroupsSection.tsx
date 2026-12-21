@@ -95,7 +95,8 @@ function AgeCardLink({
     card.id === "elementary" ||
     card.id === "middle" ||
     card.id === "high" ||
-    card.id === "college"
+    card.id === "college" ||
+    card.id === "professional"
   ) {
     return (
       <Link
