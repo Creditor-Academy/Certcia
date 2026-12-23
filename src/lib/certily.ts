@@ -94,6 +94,132 @@ export const JOURNEY = [
     skills: ["AI literacy", "Prompt design", "No-code automation", "AI product & risk"] },
 ];
 
+export type PathwayCard = {
+  id: string;
+  age: string;
+  title: string;
+  hours: string;
+  skills: string[];
+  stages: { label: string; title: string; body: string }[];
+  outcome: string;
+  accent: string;
+  text: string;
+};
+
+export const PATHWAYS_PAGE = {
+  title: "A clear skills pathway for every age and ambition",
+  body:
+    "Parents can stop after one certificate or continue to a full pathway. Each step builds new skills on the last, ends with a portfolio piece and earns a certificate issued via Certifier.",
+  seoTitle: "AI & Coding Learning Pathways by Age",
+  seoDescription:
+    "Follow a clear AI and coding roadmap from Nursery to professional. Stop after one certificate or continue through a 100-hour pathway with a showcase.",
+};
+
+export const PATHWAY_CARDS: PathwayCard[] = [
+  {
+    id: "pre-elementary",
+    age: "Nursery–K-2",
+    title: "Pre-elementary sampler",
+    hours: "100 h",
+    skills: ["Patterns & sequencing", "Block coding", "Digital safety", "AI awareness"],
+    stages: [
+      { label: "Stage 1", title: "P1", body: "Start with Playful Algorithms and Patterns" },
+      { label: "Stage 2", title: "Choose P2 or P3", body: "Block coding or digital safety" },
+      { label: "Stage 3", title: "Choose P4 or P5", body: "Robotics & logic or AI awareness" },
+      { label: "Stage 4", title: "Optional family showcase", body: "Share the learner's portfolio" },
+      { label: "Stage 5", title: "Progress to Elementary", body: "Continue when ready" },
+    ],
+    outcome: "Pattern/algorithm, block, safety, robotics and AI-awareness artefacts",
+    accent: "#FF6B4A",
+    text: "#FFFFFF",
+  },
+  {
+    id: "elementary",
+    age: "Grades 3–5",
+    title: "Elementary creator",
+    hours: "100 h",
+    skills: ["Coding games", "Data detective", "Robotics & sensors", "Responsible GenAI"],
+    stages: [
+      { label: "Stage 1", title: "E1", body: "Start with Coding Stories, Games and Animations" },
+      { label: "Stage 2", title: "E2", body: "Build data and digital citizenship skills" },
+      { label: "Stage 3", title: "Choose E3 or E4", body: "Robotics & sensors or AI explorers" },
+      { label: "Stage 4", title: "E5", body: "Responsible generative AI" },
+      { label: "Stage 5", title: "Category completion", body: "Showcase the full portfolio" },
+    ],
+    outcome: "Coding, data, prototype, AI experiment and GenAI verification",
+    accent: "#FDB92F",
+    text: "#3B2A00",
+  },
+  {
+    id: "middle",
+    age: "Grades 6–8",
+    title: "Middle school builder",
+    hours: "100 h",
+    skills: ["Python", "Data literacy", "How AI works", "Cyber safety"],
+    stages: [
+      { label: "Stage 1", title: "M1", body: "Start with Python Foundations" },
+      { label: "Stage 2", title: "M2 or M3", body: "Choose data literacy or AI perception" },
+      { label: "Stage 3", title: "M4", body: "Build a web, app or physical-computing prototype" },
+      { label: "Stage 4", title: "M5", body: "Complete cyber safety and responsible technology" },
+      { label: "Stage 5", title: "Category completion", body: "Showcase the full portfolio" },
+    ],
+    outcome: "Python, data, AI, prototype and cyber-safety portfolio",
+    accent: "#14B8A6",
+    text: "#FFFFFF",
+  },
+  {
+    id: "high",
+    age: "Grades 9–12",
+    title: "High school AI pathway",
+    hours: "100 h",
+    skills: ["Software engineering", "Machine learning", "Generative AI", "Data science"],
+    stages: [
+      { label: "Stage 1", title: "H1", body: "Start with Applied Python and Software Engineering" },
+      { label: "Stage 2", title: "H2, H3 or H4", body: "Choose ML, GenAI or data science" },
+      { label: "Stage 3", title: "Second elective", body: "Add a second specialism" },
+      { label: "Stage 4", title: "H5", body: "Complete the AI product or robotics capstone" },
+      { label: "Stage 5", title: "Capstone defence", body: "Present and defend the portfolio" },
+    ],
+    outcome: "Software repository, AI/data/GenAI evidence and capstone",
+    accent: "#2F6BFF",
+    text: "#FFFFFF",
+  },
+  {
+    id: "college",
+    age: "College & Universities",
+    title: "University pathway",
+    hours: "100 h",
+    skills: ["ML foundations", "Data engineering", "Deep learning", "AI governance"],
+    stages: [
+      { label: "Stage 1", title: "U1", body: "Start with AI and Machine Learning Foundations" },
+      { label: "Stage 2", title: "U2, U3 or U4", body: "Choose data, deep learning or governance" },
+      { label: "Stage 3", title: "Second elective", body: "Add a second technical or policy elective" },
+      { label: "Stage 4", title: "U5", body: "Complete the research and MLOps capstone" },
+      { label: "Stage 5", title: "Viva and portfolio", body: "Defend reproducible evidence" },
+    ],
+    outcome: "Technical/research/governance portfolio",
+    accent: "#8B5CF6",
+    text: "#FFFFFF",
+  },
+  {
+    id: "professional",
+    age: "Professional",
+    title: "Professional leader pathway",
+    hours: "80 h",
+    skills: ["AI literacy", "Prompt design", "No-code automation", "AI product & risk"],
+    stages: [
+      { label: "Stage 1", title: "P6", body: "Start with AI Literacy for Business Leaders" },
+      { label: "Stage 2", title: "P7", body: "Build prompt design and review capability" },
+      { label: "Stage 3", title: "P8 or P9", body: "Choose automation or AI product and risk" },
+      { label: "Stage 4", title: "Implementation review", body: "Present the workplace portfolio" },
+      { label: "Stage 5", title: "Optional P10", body: "Add educator and trainer skills" },
+    ],
+    outcome: "Use-case, prompt, workflow/product/risk portfolio",
+    accent: "#0F5C4A",
+    text: "#FFFFFF",
+  },
+];
+
 export const MAKES = [
   { badge: "Pre-elementary · P1", caption: "Picture algorithm", color: "#FF6B4A", text: "#FFFFFF" },
   { badge: "Elementary · E1", caption: "Block-coded game", color: "#FDB92F", text: "#3B2A00" },
