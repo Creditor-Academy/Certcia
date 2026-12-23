@@ -20,7 +20,7 @@ const AGE_GROUPS: { label: string; dot: string; to: any }[] = [
 
 // Temporary mapping to existing routes. Change when the new pages exist.
 const NAV_LINKS: { to: any; label: string }[] = [
-  { to: "/learning", label: "Skills & pathways" },
+  { to: "/pathways", label: "Skills & pathways" },
   { to: "/certcia-way", label: "How it works" },
   { to: "/learning/select", label: "Packages" },
   { to: "/for-enterprises", label: "For schools" },
