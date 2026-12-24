@@ -54,7 +54,7 @@ const LEARN_LINKS: { text: string; to: any }[] = [
   { text: "Skills & pathways", to: "/pathways" },
   { text: "How it works", to: "/how-it-works" },
   { text: "Personalised Tutor", to: "/certcia-way" },
-  { text: "Packages & enrol", to: "/learning/select" },
+  { text: "Packages & enrol", to: "/packages" },
 ];
 
 const TRUST_LINKS: { text: string; to: any }[] = [

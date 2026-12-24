@@ -183,7 +183,7 @@ export function PathwaysPage() {
                 Find your starting point
               </Link>
               <Link
-                to="/learning/select"
+                to="/packages"
                 className="inline-flex h-12 items-center rounded-full border border-[#E4E2F0] bg-white px-7 text-sm font-bold hover:bg-[#F7F8FC]"
               >
                 Compare packages

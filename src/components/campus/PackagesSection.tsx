@@ -81,9 +81,8 @@ export function PackagesSection() {
           ))}
         </div>
 
-        {/* Temporary target: change "to" when the packages page exists */}
         <Link
-          to="/learning/select"
+          to="/packages"
           className="mt-8 inline-flex h-12 items-center rounded-full bg-[#5B4CF5] px-7 text-sm font-bold text-white shadow-[0_12px_30px_-12px_rgba(91,76,245,0.6)] transition-colors hover:bg-[#4A3BE8]"
         >
           Compare packages
