@@ -52,7 +52,7 @@ const AGE_LINKS = [
 const LEARN_LINKS: { text: string; to: any }[] = [
   { text: "All certifications", to: "/learning" },
   { text: "Skills & pathways", to: "/pathways" },
-  { text: "How it works", to: "/certcia-way" },
+  { text: "How it works", to: "/how-it-works" },
   { text: "Personalised Tutor", to: "/certcia-way" },
   { text: "Packages & enrol", to: "/learning/select" },
 ];
