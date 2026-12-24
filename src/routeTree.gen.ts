@@ -23,6 +23,7 @@ import { Route as DashboardRouteImport } from './routes/dashboard'
 import { Route as EventsRouteImport } from './routes/events'
 import { Route as FaqsRouteImport } from './routes/faqs'
 import { Route as ForEnterprisesRouteImport } from './routes/for-enterprises'
+import { Route as HowItWorksRouteImport } from './routes/how-it-works'
 import { Route as LifeInCertciaRouteImport } from './routes/life-in-certcia'
 import { Route as LoginRouteImport } from './routes/login'
 import { Route as NewsRouteImport } from './routes/news'
@@ -107,6 +108,11 @@ const ForEnterprisesRoute = ForEnterprisesRouteImport.update({
   path: '/for-enterprises',
   getParentRoute: () => rootRouteImport,
 } as any)
+const HowItWorksRoute = HowItWorksRouteImport.update({
+  id: '/how-it-works',
+  path: '/how-it-works',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LifeInCertciaRoute = LifeInCertciaRouteImport.update({
   id: '/life-in-certcia',
   path: '/life-in-certcia',
@@ -188,6 +194,7 @@ export interface FileRoutesByFullPath {
   '/events': typeof EventsRoute
   '/faqs': typeof FaqsRoute
   '/for-enterprises': typeof ForEnterprisesRoute
+  '/how-it-works': typeof HowItWorksRoute
   '/life-in-certcia': typeof LifeInCertciaRoute
   '/login': typeof LoginRoute
   '/news': typeof NewsRoute
@@ -217,6 +224,7 @@ export interface FileRoutesByTo {
   '/events': typeof EventsRoute
   '/faqs': typeof FaqsRoute
   '/for-enterprises': typeof ForEnterprisesRoute
+  '/how-it-works': typeof HowItWorksRoute
   '/life-in-certcia': typeof LifeInCertciaRoute
   '/login': typeof LoginRoute
   '/news': typeof NewsRoute
@@ -247,6 +255,7 @@ export interface FileRoutesById {
   '/events': typeof EventsRoute
   '/faqs': typeof FaqsRoute
   '/for-enterprises': typeof ForEnterprisesRoute
+  '/how-it-works': typeof HowItWorksRoute
   '/life-in-certcia': typeof LifeInCertciaRoute
   '/login': typeof LoginRoute
   '/news': typeof NewsRoute
@@ -278,6 +287,7 @@ export interface FileRouteTypes {
     | '/events'
     | '/faqs'
     | '/for-enterprises'
+    | '/how-it-works'
     | '/life-in-certcia'
     | '/login'
     | '/news'
@@ -307,6 +317,7 @@ export interface FileRouteTypes {
     | '/events'
     | '/faqs'
     | '/for-enterprises'
+    | '/how-it-works'
     | '/life-in-certcia'
     | '/login'
     | '/news'
@@ -336,6 +347,7 @@ export interface FileRouteTypes {
     | '/events'
     | '/faqs'
     | '/for-enterprises'
+    | '/how-it-works'
     | '/life-in-certcia'
     | '/login'
     | '/news'
@@ -366,6 +378,7 @@ export interface RootRouteChildren {
   EventsRoute: typeof EventsRoute
   FaqsRoute: typeof FaqsRoute
   ForEnterprisesRoute: typeof ForEnterprisesRoute
+  HowItWorksRoute: typeof HowItWorksRoute
   LifeInCertciaRoute: typeof LifeInCertciaRoute
   LoginRoute: typeof LoginRoute
   NewsRoute: typeof NewsRoute
@@ -481,6 +494,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ForEnterprisesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/how-it-works': {
+      id: '/how-it-works'
+      path: '/how-it-works'
+      fullPath: '/how-it-works'
+      preLoaderRoute: typeof HowItWorksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/life-in-certcia': {
       id: '/life-in-certcia'
       path: '/life-in-certcia'
@@ -590,6 +610,7 @@ const rootRouteChildren: RootRouteChildren = {
   EventsRoute: EventsRoute,
   FaqsRoute: FaqsRoute,
   ForEnterprisesRoute: ForEnterprisesRoute,
+  HowItWorksRoute: HowItWorksRoute,
   LifeInCertciaRoute: LifeInCertciaRoute,
   LoginRoute: LoginRoute,
   NewsRoute: NewsRoute,
