@@ -10,6 +10,7 @@
 @source "../src/components/enterprise";
 @source "../src/components/learning-pathway";
 @source "../src/components/discovery";
+@source "../src/components/school";
 @source "../src/components/seo";
 @source "../src/components/Navbar.tsx";
 @source "../src/components/Footer.tsx";
