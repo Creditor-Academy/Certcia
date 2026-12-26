@@ -264,7 +264,7 @@ export function DiscoveryLanding({ initialBandId }: { initialBandId?: string }) 
                     params={{ courseId: course.id }}
                     className="inline-flex h-11 items-center gap-2 rounded-full bg-[#12152B] px-5 text-sm font-semibold text-white hover:bg-[#2A3158]"
                   >
-                    Enter classroom
+                    {course.code === "P1" ? "View certification" : "Enter classroom"}
                     <ArrowRight className="h-4 w-4" />
                   </Link>
                   <Link
