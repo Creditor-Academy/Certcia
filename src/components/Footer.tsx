@@ -51,7 +51,7 @@ const AGE_LINKS = [
 // Temporary targets map to existing pages. Change "to" when the new routes exist.
 const LEARN_LINKS: { text: string; to: any }[] = [
   { text: "All certifications", to: "/learning" },
-  { text: "Skills & pathways", to: "/learning" },
+  { text: "Skills & pathways", to: "/pathways" },
   { text: "How it works", to: "/certcia-way" },
   { text: "Personalised Tutor", to: "/certcia-way" },
   { text: "Packages & enrol", to: "/learning/select" },
