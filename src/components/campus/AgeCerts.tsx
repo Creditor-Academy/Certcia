@@ -165,16 +165,26 @@ export function AgeCertsSection({ slug }: { slug: string }) {
                   Certificate issued via Certifier
                 </p>
 
-                {/* Temporary target: change when /certifications/{code-title} pages exist */}
-                <Link
-                  to="/learning"
-                  search={{ stage: data.stage }}
-                  hash="courses-section"
-                  className="mt-auto pt-4 text-[12.5px] font-bold"
-                  style={{ color: data.ink }}
-                >
-                  View certification →
-                </Link>
+                {c.code === "P1" ? (
+                  <Link
+                    to="/course/$courseId"
+                    params={{ courseId: "p1-playful-algorithms-and-patterns" }}
+                    className="mt-auto pt-4 text-[12.5px] font-bold"
+                    style={{ color: data.ink }}
+                  >
+                    View certification →
+                  </Link>
+                ) : (
+                  <Link
+                    to="/learning"
+                    search={{ stage: data.stage }}
+                    hash="courses-section"
+                    className="mt-auto pt-4 text-[12.5px] font-bold"
+                    style={{ color: data.ink }}
+                  >
+                    View certification →
+                  </Link>
+                )}
               </div>
             </article>
           ))}

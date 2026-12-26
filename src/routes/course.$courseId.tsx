@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils";
 import { breadcrumbJsonLd, courseJsonLd, pageHead } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { CourseContextSections, CoursePurchaseCard } from "@/components/discovery/CourseJourneyPanels";
+import { P1CertificationPage } from "@/components/campus/P1CertificationPage";
 type CurriculumSection = CourseDetails["curriculum"][number];
 
 function LearnSkills({
@@ -323,6 +324,10 @@ function CourseLandingPage() {
         </Link>
       </div>
     );
+  }
+
+  if (course.code === "P1") {
+    return <P1CertificationPage course={course} />;
   }
 
   const toggleSection = (index: number) => {
