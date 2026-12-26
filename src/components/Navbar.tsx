@@ -22,7 +22,7 @@ const AGE_GROUPS: { label: string; dot: string; to: any }[] = [
 const NAV_LINKS: { to: any; label: string }[] = [
   { to: "/pathways", label: "Skills & pathways" },
   { to: "/how-it-works", label: "How it works" },
-  { to: "/learning/select", label: "Packages" },
+  { to: "/packages", label: "Packages" },
   { to: "/for-enterprises", label: "For schools" },
   { to: "/about", label: "About" },
 ];
@@ -141,7 +141,7 @@ export function Navbar() {
             Talk to us
           </Link>
           <Link
-            to="/learning/select"
+            to="/packages"
             className="hidden h-10 items-center rounded-full bg-[#5B4CF5] px-6 text-[13px] font-bold text-white shadow-[0_8px_24px_-10px_rgba(91,76,245,0.55)] transition-all hover:bg-[#4A3BE8] sm:inline-flex"
           >
             Enrol
@@ -192,7 +192,7 @@ export function Navbar() {
               Talk to us
             </Link>
             <Link
-              to="/learning/select"
+              to="/packages"
               className="flex h-11 items-center justify-center rounded-full bg-[#5B4CF5] text-sm font-bold text-white"
             >
               Enrol
