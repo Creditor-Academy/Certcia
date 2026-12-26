@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Check, ChevronDown, ShieldCheck } from "lucide-react";
-import packagesHero from "@/assets/certily/packages-hero.png";
+import packagesHero from "@/assets/certily/packages-hero.webp";
 import tutorRobot from "@/assets/certily/tutor-robot.webp";
 import certificatePhoto from "@/assets/certily/step-3-certificate.webp";
 import bundlePhoto from "@/assets/certily/pkg-bundle.webp";
@@ -13,6 +13,7 @@ type PackageData = {
   title: string;
   description: string;
   image: string;
+  price: string;
   meta: string;
   bestFor: string;
   bullets: readonly string[];
@@ -26,6 +27,7 @@ const PACKAGES: PackageData[] = [
     title: "Single Certificate",
     description: "Any one certification from any category",
     image: certificatePhoto,
+    price: "$49–$249/month",
     meta: "1 certification · 20 hours",
     bestFor: "Trial, targeted skill or short-term goal",
     bullets: [
@@ -39,10 +41,11 @@ const PACKAGES: PackageData[] = [
     title: "Two-Certificate Bundle",
     description: "Any two related certifications",
     image: bundlePhoto,
+    price: "$98–$498/month",
     meta: "2 certifications · 40 hours",
     bestFor: "Learner wants a focused skill pair",
     bullets: [
-      "Offer modest bundle saving; maintain separate certificates",
+      "Pair two related skills; each certificate issued independently",
       "Certificates via Certifier + Personalised Tutor",
     ],
     cta: "Enrol now",
@@ -52,6 +55,7 @@ const PACKAGES: PackageData[] = [
     title: "Three-Certificate Pathway",
     description: "Three certifications in a recommended sequence",
     image: threePhoto,
+    price: "$147–$747/month",
     meta: "3 certifications · 60 hours",
     bestFor: "Learner wants a term-length pathway",
     bullets: ["Bundle by category or theme", "Certificates via Certifier + Personalised Tutor"],
@@ -62,6 +66,7 @@ const PACKAGES: PackageData[] = [
     title: "Full Category Pathway",
     description: "All five certifications in one category",
     image: fullPhoto,
+    price: "$245–$1,245/month",
     meta: "5 certifications · 100 hours",
     bestFor: "Complete age/role pathway",
     bullets: [
@@ -76,6 +81,7 @@ const PACKAGES: PackageData[] = [
     title: "Cross-Category Progression",
     description: "Five certifications selected across stages or roles",
     image: crossPhoto,
+    price: "From $245/month",
     meta: "5 certifications · 100 hours",
     bestFor: "Mixed-age family or professional progression",
     bullets: [
@@ -89,6 +95,7 @@ const PACKAGES: PackageData[] = [
     title: "Annual Academy Pass",
     description: "Access to a planned set of certifications during the year",
     image: annualPhoto,
+    price: "Custom pricing",
     meta: "Custom",
     bestFor: "Families/organisations planning multiple learners",
     bullets: [
@@ -109,7 +116,7 @@ const COMPARISON_ROWS = [
     "4",
     "2",
     "Trial, targeted skill or short-term goal",
-    "TBC",
+    "$49–$249/month",
   ],
   [
     "Two-Certificate Bundle",
@@ -119,7 +126,7 @@ const COMPARISON_ROWS = [
     "8",
     "4",
     "Learner wants a focused skill pair",
-    "TBC",
+    "$98–$498/month",
   ],
   [
     "Three-Certificate Pathway",
@@ -129,9 +136,18 @@ const COMPARISON_ROWS = [
     "12",
     "6",
     "Learner wants a term-length pathway",
-    "TBC",
+    "$147–$747/month",
   ],
-  ["Full Category Pathway", "5", "100", "70", "20", "10", "Complete age/role pathway", "TBC"],
+  [
+    "Full Category Pathway",
+    "5",
+    "100",
+    "70",
+    "20",
+    "10",
+    "Complete age/role pathway",
+    "$245–$1,245/month",
+  ],
   [
     "Cross-Category Progression",
     "5",
@@ -140,7 +156,7 @@ const COMPARISON_ROWS = [
     "20",
     "10",
     "Mixed-age family or professional progression",
-    "TBC",
+    "From $245/month",
   ],
   [
     "Annual Academy Pass",
@@ -157,7 +173,7 @@ const COMPARISON_ROWS = [
 const ENROLMENT_STEPS = [
   ["Tell us who is learning", "Choose an age group or role"],
   ["Pick a package", "A certification, bundle or pathway"],
-  ["Choose a start date", "Cohort calendar: PLACEHOLDER"],
+  ["Choose a start date", "Join the next live cohort or start flexible guided lessons"],
   ["Start Week 1", "Orientation, diagnostic and your Personalised Tutor"],
 ] as const;
 
@@ -169,7 +185,8 @@ const FAQS = [
   },
   {
     question: "Is there a discount on bundles?",
-    answer: "The Two-Certificate Bundle includes a saving. AMOUNT TBC.",
+    answer:
+      "Packages total the listed monthly stage rate ($49–$249/month per certification, already reduced from standard rates). Eligible students, educators, and financial-aid applicants can also apply for up to 30% off.",
   },
   {
     question: "Do bundles share one certificate?",
@@ -178,7 +195,8 @@ const FAQS = [
   },
   {
     question: "What is your refund / make-up policy?",
-    answer: "PLACEHOLDER: to be defined.",
+    answer:
+      "Individual pathway purchases include a 14-day money-back guarantee. Missed live sessions can be caught up via recorded classes, milestone clinics, or make-up sessions arranged with your advisor.",
   },
 ] as const;
 
@@ -211,7 +229,7 @@ function PackageCard({ pkg }: { pkg: (typeof PACKAGES)[number] }) {
           {pkg.title}
         </h3>
         <p className="mt-2 min-h-10 text-sm leading-relaxed text-[#5A5872]">{pkg.description}</p>
-        <p className="mt-4 font-display text-sm font-extrabold text-[#5B4CF5]">PRICE PLACEHOLDER</p>
+        <p className="mt-4 font-display text-sm font-extrabold text-[#5B4CF5]">{pkg.price}</p>
         <p className="mt-4 text-sm font-bold text-[#0D0C1D]">{pkg.meta}</p>
         <p className="mt-4 text-xs font-bold uppercase tracking-[0.12em] text-[#9896A9]">
           Best for
@@ -246,7 +264,7 @@ export function PackagesPage() {
             <p className="text-xs font-semibold text-[#5A5872]">
               Home <span className="px-1 text-[#9896A9]">›</span> Packages &amp; enrol
             </p>
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#E4E2F0] bg-white px-3 py-1.5 text-xs font-bold text-[#5A5872]">
+            <div className="mt-4 inline-flex items-center gap-2 rounded-full border border-[#E4E2F0] bg-white px-3 py-1.5 text-xs font-bold text-[#5A5872]">
               <span className="h-2 w-2 rounded-full bg-[#5B4CF5]" />
               Packages &amp; enrol
             </div>
@@ -259,7 +277,8 @@ export function PackagesPage() {
               always counts.
             </p>
             <p className="mt-5 text-sm font-semibold text-[#5A5872]">
-              Prices to be confirmed: placeholders shown
+              Monthly pricing by stage: $49 Pre-elementary · $79 Elementary · $99 Middle School ·
+              $149 High School · $199 College · $249 Professional
             </p>
           </div>
 
@@ -394,7 +413,7 @@ export function PackagesPage() {
             Four simple steps
           </h2>
         </div>
-        <div className="mt-16 grid gap-4 sm:grid-cols-2 sm:mt-40 lg:grid-cols-4">
+        <div className="mt-10 grid gap-4 sm:mt-12 sm:grid-cols-2 lg:grid-cols-4">
           {ENROLMENT_STEPS.map(([title, body], index) => (
             <article
               key={title}
