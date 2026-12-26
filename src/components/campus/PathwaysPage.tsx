@@ -1,43 +1,32 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
-import collegePhoto from "@/assets/certily/pathway-college-pdf.png";
-import elementaryPhoto from "@/assets/certily/pathway-elementary-pdf.png";
-import highPhoto from "@/assets/certily/pathway-high-pdf.png";
-import middlePhoto from "@/assets/certily/pathway-middle-pdf.png";
-import preElementaryPhoto from "@/assets/certily/pathway-pre-elementary-pdf.png";
-import professionalPhoto from "@/assets/certily/pathway-professional-pdf.png";
-import pathwaysHero from "@/assets/certily/pathways-hero-pdf.png";
+import collegePhoto from "@/assets/certily/pathway-college-pdf.webp";
+import elementaryPhoto from "@/assets/certily/pathway-elementary-pdf.webp";
+import highPhoto from "@/assets/certily/pathway-high-pdf.webp";
+import middlePhoto from "@/assets/certily/pathway-middle-pdf.webp";
+import preElementaryPhoto from "@/assets/certily/pathway-pre-elementary-pdf.webp";
+import professionalPhoto from "@/assets/certily/pathway-professional-pdf.webp";
+import pathwaysHero from "@/assets/certily/pathways-hero-pdf.webp";
+import stageCertificate from "@/assets/certily/pathway-stage-certificate.webp";
+import stageRobotics from "@/assets/certily/pathway-stage-robotics.webp";
 import tutorRobot from "@/assets/certily/tutor-robot.webp";
-import preStage1 from "@/assets/certily/pre-stage-1.png";
-import preStage2 from "@/assets/certily/pre-stage-2.png";
-import preStage3 from "@/assets/certily/pre-stage-3.png";
-import preStage4 from "@/assets/certily/pre-stage-4.png";
-import preStage5 from "@/assets/certily/pre-stage-5.png";
-import elementaryStage1 from "@/assets/certily/elementary-stage-1.png";
-import elementaryStage2 from "@/assets/certily/elementary-stage-2.png";
-import elementaryStage3 from "@/assets/certily/elementary-stage-3.png";
-import elementaryStage4 from "@/assets/certily/elementary-stage-4.png";
-import elementaryStage5 from "@/assets/certily/elementary-stage-5.png";
-import middleStage1 from "@/assets/certily/middle-stage-1.png";
-import middleStage2 from "@/assets/certily/middle-stage-2.png";
-import middleStage3 from "@/assets/certily/middle-stage-3.png";
-import middleStage4 from "@/assets/certily/middle-stage-4.png";
-import middleStage5 from "@/assets/certily/middle-stage-5.png";
-import highStage1 from "@/assets/certily/high-stage-1.png";
-import highStage2 from "@/assets/certily/high-stage-2.png";
-import highStage3 from "@/assets/certily/high-stage-3.png";
-import highStage4 from "@/assets/certily/high-stage-4.png";
-import highStage5 from "@/assets/certily/high-stage-5.png";
-import collegeStage1 from "@/assets/certily/college-stage-1.png";
-import collegeStage2 from "@/assets/certily/college-stage-2.png";
-import collegeStage3 from "@/assets/certily/college-stage-3.png";
-import collegeStage4 from "@/assets/certily/college-stage-4.png";
-import collegeStage5 from "@/assets/certily/college-stage-5.png";
-import professionalStage1 from "@/assets/certily/professional-stage-1.png";
-import professionalStage2 from "@/assets/certily/professional-stage-2.png";
-import professionalStage3 from "@/assets/certily/professional-stage-3.png";
-import professionalStage4 from "@/assets/certily/professional-stage-4.png";
-import professionalStage5 from "@/assets/certily/professional-stage-5.png";
+import preStage1 from "@/assets/certily/pre-stage-1.webp";
+import preStage2 from "@/assets/certily/pre-stage-2.webp";
+import elementaryStage3 from "@/assets/certily/elementary-stage-3.webp";
+import middleStage3 from "@/assets/certily/middle-stage-3.webp";
+import middleStage4 from "@/assets/certily/middle-stage-4.webp";
+import highStage1 from "@/assets/certily/high-stage-1.webp";
+import highStage2 from "@/assets/certily/high-stage-2.webp";
+import highStage3 from "@/assets/certily/high-stage-3.webp";
+import highStage4 from "@/assets/certily/high-stage-4.webp";
+import collegeStage1 from "@/assets/certily/college-stage-1.webp";
+import collegeStage2 from "@/assets/certily/college-stage-2.webp";
+import collegeStage3 from "@/assets/certily/college-stage-3.webp";
+import collegeStage4 from "@/assets/certily/college-stage-4.webp";
+import professionalStage1 from "@/assets/certily/professional-stage-1.webp";
+import professionalStage2 from "@/assets/certily/professional-stage-2.webp";
+import professionalStage3 from "@/assets/certily/professional-stage-3.webp";
+import professionalStage4 from "@/assets/certily/professional-stage-4.webp";
 import {
   JOURNEY,
   PATHWAY_CARDS,
@@ -55,17 +44,17 @@ const PATHWAY_PHOTOS: Record<string, string> = {
 };
 
 const PATHWAY_STAGE_PHOTOS: Record<string, string[]> = {
-  "pre-elementary": [preStage1, preStage2, preStage3, preStage4, preStage5],
-  elementary: [elementaryStage1, elementaryStage2, elementaryStage3, elementaryStage4, elementaryStage5],
-  middle: [middleStage1, middleStage2, middleStage3, middleStage4, middleStage5],
-  high: [highStage1, highStage2, highStage3, highStage4, highStage5],
-  college: [collegeStage1, collegeStage2, collegeStage3, collegeStage4, collegeStage5],
+  "pre-elementary": [preStage1, preStage2, stageCertificate, stageRobotics, stageCertificate],
+  elementary: [elementaryPhoto, elementaryPhoto, elementaryStage3, stageRobotics, stageCertificate],
+  middle: [middlePhoto, middlePhoto, middleStage3, middleStage4, stageCertificate],
+  high: [highStage1, highStage2, highStage3, highStage4, stageCertificate],
+  college: [collegeStage1, collegeStage2, collegeStage3, collegeStage4, stageCertificate],
   professional: [
     professionalStage1,
     professionalStage2,
     professionalStage3,
     professionalStage4,
-    professionalStage5,
+    stageCertificate,
   ],
 };
 
@@ -194,7 +183,7 @@ export function PathwaysPage() {
             <div className="overflow-hidden rounded-[32px] border border-[#E4E2F0] bg-white p-3 shadow-[0_24px_70px_-40px_rgba(15,21,51,0.35)]">
               <img
                 src={pathwaysHero}
-                alt="AI and coding pathway visual from the Certily PDF"
+                alt="AI and coding pathway visual from the Certcia PDF"
                 className="aspect-[480/285] w-full rounded-[24px] object-cover"
               />
             </div>
@@ -363,7 +352,7 @@ export function PathwaysPage() {
             <h2 className="mt-3 font-display text-3xl font-extrabold">Pathway questions</h2>
             <img
               src={tutorRobot}
-              alt="Certily personalised tutor"
+              alt="Certcia personalised tutor"
               loading="lazy"
               decoding="async"
               className="mt-8 h-56 w-56 object-contain"
