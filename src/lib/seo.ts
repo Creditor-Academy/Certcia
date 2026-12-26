@@ -21,6 +21,7 @@ export function pageHead({
   image = OG_IMAGE,
   type = "website",
   noIndex = false,
+  appendSiteName = true,
 }: {
   title: string;
   description?: string;
@@ -28,9 +29,13 @@ export function pageHead({
   image?: string;
   type?: string;
   noIndex?: boolean;
+  appendSiteName?: boolean;
 }) {
   const url = absoluteUrl(path);
-  const fullTitle = title.includes(SITE_NAME) ? title : `${title} — ${SITE_NAME}`;
+  const fullTitle =
+    !appendSiteName || title.includes(SITE_NAME)
+      ? title
+      : `${title} — ${SITE_NAME}`;
   return {
     meta: [
       { title: fullTitle },
