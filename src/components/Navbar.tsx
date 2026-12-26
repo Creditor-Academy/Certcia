@@ -23,7 +23,7 @@ const NAV_LINKS: { to: any; label: string }[] = [
   { to: "/pathways", label: "Skills & pathways" },
   { to: "/how-it-works", label: "How it works" },
   { to: "/packages", label: "Packages" },
-  { to: "/for-enterprises", label: "For schools" },
+  { to: "/schoolsorganisations", label: "For schools" },
   { to: "/about", label: "About" },
 ];
 

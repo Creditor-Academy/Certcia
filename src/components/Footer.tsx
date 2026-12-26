@@ -61,8 +61,8 @@ const TRUST_LINKS: { text: string; to: any }[] = [
   { text: "Certificates via Certifier", to: "/certcia-way" },
   { text: "Safety & responsible AI", to: "/about" },
   { text: "Curriculum alignment", to: "/learning" },
-  { text: "For educators", to: "/for-enterprises" },
-  { text: "Schools & organisations", to: "/for-enterprises" },
+  { text: "For educators", to: "/schoolsorganisations" },
+  { text: "Schools & organisations", to: "/schoolsorganisations" },
 ];
 
 const COMPANY_LINKS: { text: string; to: any }[] = [
@@ -110,6 +110,7 @@ export function Footer() {
               </span>
               <img src={certifierLogo} alt="Certifier" className="h-3.5 w-auto" />
             </div>
+            <p className="mt-3 text-[11px] text-white/55">PLACEHOLDER: email · phone · address</p>
           </div>
 
           {/* Who is learning? */}
