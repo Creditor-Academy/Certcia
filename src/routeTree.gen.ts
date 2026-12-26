@@ -30,6 +30,7 @@ import { Route as NewsRouteImport } from './routes/news'
 import { Route as PackagesRouteImport } from './routes/packages'
 import { Route as PathwaysRouteImport } from './routes/pathways'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
+import { Route as SchoolsorganisationsRouteImport } from './routes/schoolsorganisations'
 import { Route as SignupRouteImport } from './routes/signup'
 import { Route as TermsAndConditionsRouteImport } from './routes/terms-and-conditions'
 import { Route as AiCoursesAgeRouteImport } from './routes/ai-courses.$age'
@@ -144,6 +145,11 @@ const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
   path: '/privacy-policy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SchoolsorganisationsRoute = SchoolsorganisationsRouteImport.update({
+  id: '/schoolsorganisations',
+  path: '/schoolsorganisations',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SignupRoute = SignupRouteImport.update({
   id: '/signup',
   path: '/signup',
@@ -207,6 +213,7 @@ export interface FileRoutesByFullPath {
   '/packages': typeof PackagesRoute
   '/pathways': typeof PathwaysRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/schoolsorganisations': typeof SchoolsorganisationsRoute
   '/signup': typeof SignupRoute
   '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/ai-courses/$age': typeof AiCoursesAgeRoute
@@ -238,6 +245,7 @@ export interface FileRoutesByTo {
   '/packages': typeof PackagesRoute
   '/pathways': typeof PathwaysRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/schoolsorganisations': typeof SchoolsorganisationsRoute
   '/signup': typeof SignupRoute
   '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/ai-courses/$age': typeof AiCoursesAgeRoute
@@ -270,6 +278,7 @@ export interface FileRoutesById {
   '/packages': typeof PackagesRoute
   '/pathways': typeof PathwaysRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/schoolsorganisations': typeof SchoolsorganisationsRoute
   '/signup': typeof SignupRoute
   '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/ai-courses/$age': typeof AiCoursesAgeRoute
@@ -303,6 +312,7 @@ export interface FileRouteTypes {
     | '/packages'
     | '/pathways'
     | '/privacy-policy'
+    | '/schoolsorganisations'
     | '/signup'
     | '/terms-and-conditions'
     | '/ai-courses/$age'
@@ -334,6 +344,7 @@ export interface FileRouteTypes {
     | '/packages'
     | '/pathways'
     | '/privacy-policy'
+    | '/schoolsorganisations'
     | '/signup'
     | '/terms-and-conditions'
     | '/ai-courses/$age'
@@ -365,6 +376,7 @@ export interface FileRouteTypes {
     | '/packages'
     | '/pathways'
     | '/privacy-policy'
+    | '/schoolsorganisations'
     | '/signup'
     | '/terms-and-conditions'
     | '/ai-courses/$age'
@@ -397,6 +409,7 @@ export interface RootRouteChildren {
   PackagesRoute: typeof PackagesRoute
   PathwaysRoute: typeof PathwaysRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
+  SchoolsorganisationsRoute: typeof SchoolsorganisationsRoute
   SignupRoute: typeof SignupRoute
   TermsAndConditionsRoute: typeof TermsAndConditionsRoute
   AiCoursesAgeRoute: typeof AiCoursesAgeRoute
@@ -556,6 +569,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PrivacyPolicyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/schoolsorganisations': {
+      id: '/schoolsorganisations'
+      path: '/schoolsorganisations'
+      fullPath: '/schoolsorganisations'
+      preLoaderRoute: typeof SchoolsorganisationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/signup': {
       id: '/signup'
       path: '/signup'
@@ -637,6 +657,7 @@ const rootRouteChildren: RootRouteChildren = {
   PackagesRoute: PackagesRoute,
   PathwaysRoute: PathwaysRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
+  SchoolsorganisationsRoute: SchoolsorganisationsRoute,
   SignupRoute: SignupRoute,
   TermsAndConditionsRoute: TermsAndConditionsRoute,
   AiCoursesAgeRoute: AiCoursesAgeRoute,
