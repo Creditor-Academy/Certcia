@@ -220,6 +220,175 @@ export const PATHWAY_CARDS: PathwayCard[] = [
   },
 ];
 
+export type HowItWorksStep = {
+  number: string;
+  title: string;
+  body: string;
+};
+
+export type LearningModelPart = {
+  percent: string;
+  hours: string;
+  title: string;
+  body: string;
+};
+
+export type LearningWeek = {
+  week: string;
+  title: string;
+  body: string;
+};
+
+export type AssessmentArea = {
+  area: string;
+  weight: string;
+  preElementary: string;
+  middleHigh: string;
+  collegeProfessional: string;
+};
+
+export const HOW_IT_WORKS_PAGE = {
+  title: "How a Certcia skill certification works",
+  body:
+    "Every certification follows the same six-week rhythm: live classes, self-paced practice, a Personalised Tutor and a real project, ending in a verifiable certificate issued via Certifier.",
+  seoTitle: "How Certcia Certifications Work",
+  seoDescription:
+    "Learn how Certcia certifications work: 20 hours over six weeks, live teaching, self-paced practice, a Personalised Tutor, project assessment and a certificate via Certifier.",
+};
+
+export const HOW_IT_WORKS_STEPS: HowItWorksStep[] = [
+  {
+    number: "01",
+    title: "Choose an age group & skill",
+    body: "Six age groups, five certifications each. Prerequisites are listed on every certification.",
+  },
+  {
+    number: "02",
+    title: "Learn live for 6 weeks",
+    body: "18 live classes plus a milestone clinic, self-paced practice and a Personalised Tutor at your pace.",
+  },
+  {
+    number: "03",
+    title: "Build, present, get certified",
+    body: "Submit your artefact, meet the rubric and responsible-use check, and receive your certificate via Certifier.",
+  },
+];
+
+export const LEARNING_MODEL: LearningModelPart[] = [
+  {
+    percent: "70%",
+    hours: "14 h",
+    title: "Facilitator-led classes",
+    body: "18 × 45-minute classes, three a week for six weeks, plus one 30-minute milestone clinic.",
+  },
+  {
+    percent: "20%",
+    hours: "4 h",
+    title: "Self-paced learning",
+    body: "Videos, readings, practice and quizzes, about 40 minutes a week.",
+  },
+  {
+    percent: "10%",
+    hours: "2 h",
+    title: "Project & capstone",
+    body: "Create, test, document and present a meaningful artefact.",
+  },
+];
+
+export const LEARNING_WEEKS: LearningWeek[] = [
+  {
+    week: "Week 1",
+    title: "Orientation",
+    body: "Diagnostic, core concepts and demonstration. Choose a problem or creative brief.",
+  },
+  {
+    week: "Week 2",
+    title: "Guided lab",
+    body: "Coding, data or design practice. Draft artefact checkpoint.",
+  },
+  {
+    week: "Week 3",
+    title: "Build + clinic",
+    body: "Troubleshoot, get feedback and attend the 30-minute milestone clinic.",
+  },
+  {
+    week: "Week 4",
+    title: "Applied studio",
+    body: "Deeper skills, revision and evidence collection.",
+  },
+  {
+    week: "Week 5",
+    title: "Test & review",
+    body: "User/model testing, critique and the responsible-use review.",
+  },
+  {
+    week: "Week 6",
+    title: "Present",
+    body: "Final studio, presentations or defence, and next-pathway advice.",
+  },
+];
+
+export const ASSESSMENT_RUBRIC: AssessmentArea[] = [
+  {
+    area: "Conceptual understanding",
+    weight: "25%",
+    preElementary: "Picture, oral explanation, demonstration or concept map",
+    middleHigh: "Quiz, concept map, explanation or code walkthrough",
+    collegeProfessional: "Technical report, policy memo, viva or applied analysis",
+  },
+  {
+    area: "Application / technical skill",
+    weight: "30%",
+    preElementary: "Block program, chart, physical prototype or checked creative work",
+    middleHigh: "Python program, notebook, model experiment, prototype or capstone",
+    collegeProfessional: "Reproducible code, pipeline, deployment, governance plan or product artefact",
+  },
+  {
+    area: "Responsible practice",
+    weight: "20%",
+    preElementary: "Safe-use routine, source check, consent/privacy explanation",
+    middleHigh: "Risk check, data limitations, testing, citation and responsible-use analysis",
+    collegeProfessional: "Impact assessment, monitoring, controls, policy, security and compliance reasoning",
+  },
+  {
+    area: "Communication / collaboration",
+    weight: "15%",
+    preElementary: "Show-and-tell, team role and reflection",
+    middleHigh: "Presentation, peer review, documentation and teamwork",
+    collegeProfessional: "Defence, stakeholder presentation, portfolio README and review record",
+  },
+  {
+    area: "Process / reflection",
+    weight: "10%",
+    preElementary: "Before/after drawing or simple reflection",
+    middleHigh: "Debugging log, test record and reflection",
+    collegeProfessional: "Experiment log, version history, lessons learned and next-step plan",
+  },
+];
+
+export const CERTIFICATE_REQUIREMENTS = [
+  {
+    number: "01",
+    title: "Complete the learning",
+    body: "Attend the live classes and finish the self-paced work.",
+  },
+  {
+    number: "02",
+    title: "Submit the artefact",
+    body: "The project or capstone, with explanation or defence.",
+  },
+  {
+    number: "03",
+    title: "Meet the rubric threshold",
+    body: "70% is the recommended pass mark.",
+  },
+  {
+    number: "04",
+    title: "Responsible-use check",
+    body: "Required in every certification.",
+  },
+] as const;
+
 export const MAKES = [
   { badge: "Pre-elementary · P1", caption: "Picture algorithm", color: "#FF6B4A", text: "#FFFFFF" },
   { badge: "Elementary · E1", caption: "Block-coded game", color: "#FDB92F", text: "#3B2A00" },
