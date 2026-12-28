@@ -1,8 +1,9 @@
-import { Link, useNavigate } from "@tanstack/react-router";
+import { Link } from "@tanstack/react-router";
+import { useAddToPath } from "@/hooks/use-add-to-path";
 import { useCart } from "@/lib/CartContext";
 import { useCurrency } from "@/lib/CurrencyContext";
 import type { CourseDetails } from "@/lib/courses";
-import { courseByCode, findStageForCode, getJourney, readDraft, writeDraft } from "@/lib/journey";
+import { courseByCode, findStageForCode, getJourney } from "@/lib/journey";
 import { pathwayToRouteId } from "@/lib/pathways";
 
 export function CourseContextSections({ course }: { course: CourseDetails }) {
@@ -47,23 +48,8 @@ export function CourseContextSections({ course }: { course: CourseDetails }) {
 export function CoursePurchaseCard({ course }: { course: CourseDetails }) {
   const { formatPrice } = useCurrency();
   const { isInCart } = useCart();
-  const navigate = useNavigate();
+  const addToPath = useAddToPath(course);
   const placement = findStageForCode(course.code);
-
-  const choose = () => {
-    const draft = readDraft();
-    const codes = draft.codes.includes(course.code) ? draft.codes : [...draft.codes, course.code];
-    const bandId = placement?.journey.bandId ?? draft.bandId;
-    writeDraft({ ...draft, codes, bandId });
-    navigate({
-      to: "/learning/select",
-      search: {
-        band: bandId ?? undefined,
-        codes: codes.join(","),
-        step: "review",
-      },
-    });
-  };
 
   return (
     <div className="overflow-hidden rounded-[1.75rem] bg-white shadow-[0_28px_60px_-24px_rgba(15,21,51,0.4)] ring-1 ring-[#E7E5F1]">
@@ -83,7 +69,7 @@ export function CoursePurchaseCard({ course }: { course: CourseDetails }) {
         </div>
         <button
           type="button"
-          onClick={choose}
+          onClick={addToPath}
           className="mt-5 h-12 w-full rounded-full bg-[#5B4CF5] text-sm font-bold text-white shadow-[0_10px_24px_-12px_rgba(91,76,245,0.8)] hover:bg-[#4A3BE0]"
         >
           Add to my path
