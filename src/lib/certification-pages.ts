@@ -12,10 +12,19 @@ const MIDDLE_SCHOOL: CertificationStage = {
   next: { stage: "high", title: "High School" },
 };
 
+const HIGH_SCHOOL: CertificationStage = {
+  slug: "high",
+  recommendedOrder: "H1 → choose H2/H3/H4 → H5",
+  next: { stage: "college", title: "College & Universities" },
+};
+
 const CERTIFICATION_STAGES: Record<string, CertificationStage> = {
   M1: MIDDLE_SCHOOL,
   M2: MIDDLE_SCHOOL,
   M3: MIDDLE_SCHOOL,
+  M4: MIDDLE_SCHOOL,
+  M5: MIDDLE_SCHOOL,
+  H1: HIGH_SCHOOL,
 };
 
 export type CertificationPageData = {
