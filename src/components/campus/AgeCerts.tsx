@@ -1,7 +1,9 @@
 import { Link } from "@tanstack/react-router";
 import { Award } from "lucide-react";
 import type { ReactNode } from "react";
+import { hasCertificationPage } from "@/lib/certification-pages";
 import { AGE_CERTS } from "@/lib/certily";
+import { findCourseByIdOrCode } from "@/lib/courses";
 import { PHOTOS } from "@/components/campus/AgeSkills";
 import fallbackPathway from "@/assets/certily/hero-teens-robot.webp";
 import liveClass from "@/assets/certily/step-2-learn-live.webp";
@@ -165,16 +167,26 @@ export function AgeCertsSection({ slug }: { slug: string }) {
                   Certificate issued via Certifier
                 </p>
 
-                {/* Temporary target: change when /certifications/{code-title} pages exist */}
-                <Link
-                  to="/learning"
-                  search={{ stage: data.stage }}
-                  hash="courses-section"
-                  className="mt-auto pt-4 text-[12.5px] font-bold"
-                  style={{ color: data.ink }}
-                >
-                  View certification →
-                </Link>
+                {hasCertificationPage(c.code) ? (
+                  <Link
+                    to="/course/$courseId"
+                    params={{ courseId: findCourseByIdOrCode(c.code)?.id ?? c.code }}
+                    className="mt-auto pt-4 text-[12.5px] font-bold"
+                    style={{ color: data.ink }}
+                  >
+                    View certification →
+                  </Link>
+                ) : (
+                  <Link
+                    to="/learning"
+                    search={{ stage: data.stage }}
+                    hash="courses-section"
+                    className="mt-auto pt-4 text-[12.5px] font-bold"
+                    style={{ color: data.ink }}
+                  >
+                    View certification →
+                  </Link>
+                )}
               </div>
             </article>
           ))}

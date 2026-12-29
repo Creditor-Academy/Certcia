@@ -6,6 +6,8 @@ import { cn } from "@/lib/utils";
 import { breadcrumbJsonLd, courseJsonLd, pageHead } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { CourseContextSections, CoursePurchaseCard } from "@/components/discovery/CourseJourneyPanels";
+import { CertificationPage } from "@/components/campus/CertificationPage";
+import { getCertificationPage } from "@/lib/certification-pages";
 type CurriculumSection = CourseDetails["curriculum"][number];
 
 function LearnSkills({
@@ -323,6 +325,11 @@ function CourseLandingPage() {
         </Link>
       </div>
     );
+  }
+
+  const certificationPage = getCertificationPage(course.code);
+  if (certificationPage) {
+    return <CertificationPage key={course.id} course={course} data={certificationPage} />;
   }
 
   const toggleSection = (index: number) => {

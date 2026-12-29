@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, Clock } from "lucide-react";
+import { hasCertificationPage } from "@/lib/certification-pages";
 import { coursesForBand } from "@/lib/courses";
 import { catalogBands } from "@/lib/journey";
 import { getPathwayThumbnail, pathwayToRouteId } from "@/lib/pathways";
@@ -264,7 +265,7 @@ export function DiscoveryLanding({ initialBandId }: { initialBandId?: string }) 
                     params={{ courseId: course.id }}
                     className="inline-flex h-11 items-center gap-2 rounded-full bg-[#12152B] px-5 text-sm font-semibold text-white hover:bg-[#2A3158]"
                   >
-                    Enter classroom
+                    {hasCertificationPage(course.code) ? "View certification" : "Enter classroom"}
                     <ArrowRight className="h-4 w-4" />
                   </Link>
                   <Link
