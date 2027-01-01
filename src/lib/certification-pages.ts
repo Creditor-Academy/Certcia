@@ -18,6 +18,12 @@ const HIGH_SCHOOL: CertificationStage = {
   next: { stage: "college", title: "College & Universities" },
 };
 
+const COLLEGE_UNIVERSITY: CertificationStage = {
+  slug: "college",
+  recommendedOrder: "U1 → U2/U3/U4 → U5",
+  next: { stage: "professional", title: "Professional" },
+};
+
 const CERTIFICATION_STAGES: Record<string, CertificationStage> = {
   M1: MIDDLE_SCHOOL,
   M2: MIDDLE_SCHOOL,
@@ -28,6 +34,9 @@ const CERTIFICATION_STAGES: Record<string, CertificationStage> = {
   H2: HIGH_SCHOOL,
   H3: HIGH_SCHOOL,
   H4: HIGH_SCHOOL,
+  H5: HIGH_SCHOOL,
+  U1: COLLEGE_UNIVERSITY,
+  U2: COLLEGE_UNIVERSITY,
 };
 
 export type CertificationPageData = {
